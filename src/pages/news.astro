@@ -263,6 +263,10 @@
     .infographic-card canvas {
       width: 100% !important;
     }
+    .chart-wrap {
+      position: relative;
+      width: 100%;
+    }
     .infographic-card .card-footnote {
       font-family: var(--ff-ui); font-size: 0.65rem;
       color: var(--c-text-muted); margin-top: 12px;
@@ -628,7 +632,7 @@
       <div class="infographic-card">
         <div class="card-header">Survey Results</div>
         <div class="card-title">Top 10 Stressors Reported by Married Fathers</div>
-        <canvas id="newsChartTopStressors" height="300"></canvas>
+        <div class="chart-wrap" style="height:360px;"><canvas id="newsChartTopStressors"></canvas></div>
         <div class="card-footnote">
           Source: Paternal Domestic Stress Inventory (PDSI), N = 1,847.
           Red bars = spouse-related; blue bar = child-related. Error bars omitted for clarity.
@@ -666,7 +670,7 @@
       <div class="infographic-card">
         <div class="card-header">Key Finding</div>
         <div class="card-title">Stress Ratio Grows With Marriage Duration</div>
-        <canvas id="newsChartDuration" height="260"></canvas>
+        <div class="chart-wrap" style="height:280px;"><canvas id="newsChartDuration"></canvas></div>
         <div class="card-footnote">
           Gold diamonds show the SRSI&ndash;to&ndash;CRSI ratio (right axis). The gap between spousal
           and child stress widens over time.
@@ -690,7 +694,7 @@
       <div class="infographic-card">
         <div class="card-header">Poll Results</div>
         <div class="card-title">&ldquo;What Is Your Single Greatest Daily Stressor?&rdquo;</div>
-        <canvas id="newsChartDonut" height="260"></canvas>
+        <div class="chart-wrap" style="height:280px;"><canvas id="newsChartDonut"></canvas></div>
         <div class="card-footnote">
           Participants chose one option. Nearly half pointed at their spouse.
         </div>
