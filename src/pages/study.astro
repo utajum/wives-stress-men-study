@@ -1,0 +1,1397 @@
+---
+/**
+ * DISCLAIMER: This is a FICTIONAL satirical/parody research paper
+ * created entirely for entertainment purposes. No real study was conducted.
+ * All data, authors, institutions, and citations are fabricated.
+ */
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Comparative Analysis of Perceived Stress Sources Among Married Fathers | JDBS</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <style>
+      /* ─── Reset & Base ─── */
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      :root {
+        --serif: 'Crimson Pro', 'Georgia', 'Times New Roman', serif;
+        --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        --mono: 'JetBrains Mono', 'Fira Code', monospace;
+        --col-bg: #fdfbf7;
+        --col-paper: #ffffff;
+        --col-text: #1a1a1a;
+        --col-muted: #5a5a5a;
+        --col-accent: #8b1a1a;
+        --col-accent-light: #c0392b;
+        --col-blue: #2c3e7a;
+        --col-blue-light: #3a5bc7;
+        --col-gold: #d4a437;
+        --col-border: #d5d0c4;
+        --col-table-stripe: #f8f6f1;
+        --col-satire-bg: #fff3cd;
+        --col-satire-border: #ffc107;
+        --col-satire-text: #856404;
+        --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+        --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+        --shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+        --max-w: 820px;
+        --gap: 1.6rem;
+      }
+
+      html { font-size: 17px; scroll-behavior: smooth; }
+
+      body {
+        font-family: var(--serif);
+        color: var(--col-text);
+        background: var(--col-bg);
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* ─── Satire Banner ─── */
+      .satire-banner {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: linear-gradient(135deg, #ff6b6b, #ffc107);
+        color: #1a1a1a;
+        text-align: center;
+        padding: 0.6rem 1rem;
+        font-family: var(--sans);
+        font-weight: 700;
+        font-size: 0.82rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      }
+      .satire-banner span { margin: 0 0.5rem; }
+
+      /* ─── Journal Header ─── */
+      .journal-header {
+        background: var(--col-blue);
+        color: white;
+        padding: 1.5rem 2rem;
+        text-align: center;
+        border-bottom: 4px solid var(--col-gold);
+      }
+      .journal-name {
+        font-family: var(--serif);
+        font-size: 1.6rem;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        margin-bottom: 0.3rem;
+      }
+      .journal-meta {
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        opacity: 0.85;
+        letter-spacing: 0.05em;
+      }
+      .journal-meta span { margin: 0 0.5rem; }
+
+      /* ─── Paper Container ─── */
+      .paper {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      /* ─── Satire Disclaimer Box ─── */
+      .disclaimer-box {
+        background: var(--col-satire-bg);
+        border: 2px solid var(--col-satire-border);
+        border-radius: 8px;
+        padding: 1.2rem 1.5rem;
+        margin: 2rem 0;
+        font-family: var(--sans);
+        font-size: 0.82rem;
+        color: var(--col-satire-text);
+        line-height: 1.6;
+      }
+      .disclaimer-box strong {
+        display: block;
+        font-size: 0.9rem;
+        margin-bottom: 0.3rem;
+      }
+
+      /* ─── Title Block ─── */
+      .title-block {
+        text-align: center;
+        padding: 2.5rem 0 1.5rem;
+        border-bottom: 1px solid var(--col-border);
+        margin-bottom: 2rem;
+      }
+      .article-type {
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--col-accent);
+        margin-bottom: 1rem;
+      }
+      .paper-title {
+        font-family: var(--serif);
+        font-size: 1.65rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--col-text);
+        margin-bottom: 1.5rem;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .authors {
+        font-family: var(--sans);
+        font-size: 0.85rem;
+        color: var(--col-muted);
+        margin-bottom: 0.8rem;
+      }
+      .authors .author-name {
+        font-weight: 600;
+        color: var(--col-text);
+      }
+      .affiliations {
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        color: var(--col-muted);
+        font-style: italic;
+        line-height: 1.5;
+      }
+      .paper-dates {
+        font-family: var(--sans);
+        font-size: 0.7rem;
+        color: var(--col-muted);
+        margin-top: 1rem;
+        letter-spacing: 0.02em;
+      }
+      .paper-dates span { margin: 0 0.6rem; }
+
+      /* ─── Hero Image ─── */
+      .hero-image {
+        margin: 0 -1.5rem 2rem;
+        position: relative;
+        overflow: hidden;
+        border-radius: 0;
+        max-height: 500px;
+      }
+      .hero-image img {
+        width: 100%;
+        height: auto;
+        max-height: 500px;
+        object-fit: cover;
+        display: block;
+      }
+      .hero-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        color: white;
+        padding: 2rem 1.5rem 1rem;
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-style: italic;
+      }
+
+      /* ─── Abstract ─── */
+      .abstract-box {
+        background: #f5f3ee;
+        border-left: 4px solid var(--col-blue);
+        padding: 1.5rem 1.8rem;
+        margin-bottom: 2rem;
+        border-radius: 0 6px 6px 0;
+      }
+      .abstract-box h2 {
+        font-family: var(--sans);
+        font-size: 0.8rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--col-blue);
+        margin-bottom: 0.8rem;
+      }
+      .abstract-box p {
+        font-size: 0.92rem;
+        line-height: 1.7;
+      }
+      .keywords {
+        margin-top: 1rem;
+        font-family: var(--sans);
+        font-size: 0.78rem;
+        color: var(--col-muted);
+      }
+      .keywords strong {
+        color: var(--col-text);
+      }
+
+      /* ─── Section Headings ─── */
+      .section-heading {
+        font-family: var(--sans);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--col-blue);
+        margin: 2.5rem 0 1rem;
+        padding-bottom: 0.4rem;
+        border-bottom: 2px solid var(--col-border);
+      }
+      .subsection-heading {
+        font-family: var(--sans);
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--col-text);
+        margin: 1.8rem 0 0.8rem;
+      }
+
+      /* ─── Body Text ─── */
+      .body-text {
+        margin-bottom: 1rem;
+        text-align: justify;
+        hyphens: auto;
+      }
+      .body-text.indent {
+        text-indent: 2em;
+      }
+
+      /* ─── Tables ─── */
+      .table-container {
+        margin: 1.5rem 0 2rem;
+        overflow-x: auto;
+      }
+      .table-caption {
+        font-family: var(--sans);
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--col-text);
+        margin-bottom: 0.6rem;
+        line-height: 1.4;
+      }
+      .table-caption em {
+        font-weight: 400;
+        color: var(--col-muted);
+      }
+      .data-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: var(--sans);
+        font-size: 0.8rem;
+        line-height: 1.5;
+      }
+      .data-table thead th {
+        background: var(--col-blue);
+        color: white;
+        font-weight: 600;
+        padding: 0.6rem 0.8rem;
+        text-align: left;
+        font-size: 0.75rem;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+      .data-table tbody td {
+        padding: 0.5rem 0.8rem;
+        border-bottom: 1px solid #e8e5de;
+      }
+      .data-table tbody tr:nth-child(even) {
+        background: var(--col-table-stripe);
+      }
+      .data-table tbody tr:hover {
+        background: #edeadf;
+      }
+      .data-table .num {
+        text-align: right;
+        font-family: var(--mono);
+        font-size: 0.78rem;
+      }
+      .data-table .highlight-row {
+        background: #fef3e2 !important;
+        font-weight: 600;
+      }
+      .table-note {
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        color: var(--col-muted);
+        margin-top: 0.4rem;
+        font-style: italic;
+        line-height: 1.4;
+      }
+
+      /* ─── Figures / Charts ─── */
+      .figure {
+        margin: 2rem 0;
+        background: var(--col-paper);
+        border: 1px solid var(--col-border);
+        border-radius: 8px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow-sm);
+      }
+      .figure-label {
+        font-family: var(--sans);
+        font-size: 0.82rem;
+        font-weight: 700;
+        color: var(--col-blue);
+        margin-bottom: 1rem;
+      }
+      .figure canvas {
+        width: 100% !important;
+        max-height: 380px;
+      }
+      .figure-caption {
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        color: var(--col-muted);
+        margin-top: 1rem;
+        line-height: 1.5;
+        font-style: italic;
+        border-top: 1px solid #eee;
+        padding-top: 0.8rem;
+      }
+
+      /* ─── Image Figures ─── */
+      .image-figure {
+        margin: 2rem 0;
+        text-align: center;
+      }
+      .image-figure img {
+        max-width: 100%;
+        border-radius: 6px;
+        box-shadow: var(--shadow-md);
+      }
+      .image-figure figcaption {
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        color: var(--col-muted);
+        margin-top: 0.8rem;
+        font-style: italic;
+        line-height: 1.5;
+      }
+
+      /* ─── Callout / Quote ─── */
+      .callout {
+        background: #f0ede5;
+        border-left: 4px solid var(--col-accent);
+        padding: 1.2rem 1.5rem;
+        margin: 1.5rem 0;
+        border-radius: 0 6px 6px 0;
+        font-style: italic;
+        font-size: 0.95rem;
+      }
+      .callout cite {
+        display: block;
+        margin-top: 0.5rem;
+        font-family: var(--sans);
+        font-size: 0.78rem;
+        color: var(--col-muted);
+        font-style: normal;
+      }
+
+      /* ─── Survey Question List ─── */
+      .survey-questions {
+        list-style: none;
+        counter-reset: sq;
+        margin: 1rem 0;
+      }
+      .survey-questions li {
+        counter-increment: sq;
+        padding: 0.7rem 0 0.7rem 3.2rem;
+        border-bottom: 1px solid #eee;
+        font-size: 0.88rem;
+        position: relative;
+      }
+      .survey-questions li::before {
+        content: "Q" counter(sq);
+        position: absolute;
+        left: 0;
+        top: 0.7rem;
+        font-family: var(--sans);
+        font-size: 0.7rem;
+        font-weight: 700;
+        color: white;
+        background: var(--col-blue);
+        padding: 0.15rem 0.5rem;
+        border-radius: 3px;
+      }
+
+      /* ─── Stats Highlight ─── */
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        margin: 1.5rem 0;
+      }
+      .stat-card {
+        background: linear-gradient(135deg, var(--col-blue), #4a6fd8);
+        color: white;
+        padding: 1.2rem;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: var(--shadow-md);
+      }
+      .stat-card .stat-value {
+        font-family: var(--mono);
+        font-size: 2rem;
+        font-weight: 700;
+        display: block;
+      }
+      .stat-card .stat-label {
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        opacity: 0.9;
+        margin-top: 0.3rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+      .stat-card.accent {
+        background: linear-gradient(135deg, var(--col-accent), #c0392b);
+      }
+      .stat-card.gold {
+        background: linear-gradient(135deg, #b8860b, #d4a437);
+      }
+
+      /* ─── References ─── */
+      .references {
+        font-size: 0.82rem;
+        line-height: 1.6;
+      }
+      .references p {
+        padding-left: 2em;
+        text-indent: -2em;
+        margin-bottom: 0.6rem;
+      }
+
+      /* ─── Appendix ─── */
+      .appendix {
+        background: #f8f6f1;
+        padding: 2rem 1.5rem;
+        margin: 2rem -1.5rem 0;
+        border-top: 3px solid var(--col-border);
+      }
+
+      /* ─── Cross-link banner ─── */
+      .crosslink-banner {
+        display: flex; align-items: center; gap: 14px;
+        background: linear-gradient(135deg, #1a1a1a, #333);
+        color: #fff; border-radius: 8px;
+        padding: 16px 20px; margin: 2rem 0;
+        text-decoration: none; transition: transform 0.15s, box-shadow 0.15s;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        font-family: var(--sans);
+      }
+      .crosslink-banner:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+      .crosslink-banner .cl-icon { font-size: 1.6rem; flex-shrink: 0; }
+      .crosslink-banner .cl-text { flex: 1; }
+      .crosslink-banner .cl-title { font-size: 0.82rem; font-weight: 700; }
+      .crosslink-banner .cl-desc { font-size: 0.7rem; opacity: 0.7; margin-top: 2px; }
+      .crosslink-banner .cl-arrow { font-size: 1.3rem; opacity: 0.5; }
+
+      /* ─── Footer ─── */
+      .paper-footer {
+        background: var(--col-blue);
+        color: white;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 3rem;
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        line-height: 1.6;
+      }
+      .paper-footer a {
+        color: var(--col-gold);
+      }
+
+      /* ─── Divider ─── */
+      .section-divider {
+        text-align: center;
+        margin: 2rem 0;
+        color: var(--col-border);
+        font-size: 1.2rem;
+        letter-spacing: 0.5em;
+      }
+
+      /* ─── Responsive ─── */
+      @media (max-width: 640px) {
+        html { font-size: 15px; }
+        .paper { padding: 0 1rem; }
+        .paper-title { font-size: 1.3rem; }
+        .hero-image { margin: 0 -1rem 1.5rem; }
+        .stats-grid { grid-template-columns: 1fr; }
+        .figure { padding: 1rem; }
+        .appendix { margin: 2rem -1rem 0; padding: 1.5rem 1rem; }
+      }
+
+      /* ─── Print ─── */
+      @media print {
+        .satire-banner { position: static; }
+        .hero-image { max-height: 300px; }
+        body { font-size: 11pt; }
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- ═══════════ SATIRE BANNER ═══════════ -->
+    <div class="satire-banner">
+      <span>&#9888;</span> SATIRE / PARODY <span>&#8212;</span> This is a fictional research paper created for entertainment purposes only <span>&#8212;</span> No real study was conducted <span>&#9888;</span>
+    </div>
+
+    <!-- ═══════════ JOURNAL HEADER ═══════════ -->
+    <header class="journal-header">
+      <div class="journal-name">Journal of Domestic Behavioral Sciences</div>
+      <div class="journal-meta">
+        <span>Vol. 47, No. 3</span>
+        <span>|</span>
+        <span>pp. 214&ndash;238</span>
+        <span>|</span>
+        <span>June 2025</span>
+        <span>|</span>
+        <span>ISSN 0000-0000 (Fictional)</span>
+        <span>|</span>
+        <span>DOI: 10.0000/jdbs.2025.fake.00214</span>
+      </div>
+    </header>
+
+    <!-- ═══════════ PAPER BODY ═══════════ -->
+    <main class="paper">
+
+      <!-- ─── Disclaimer ─── -->
+      <div class="disclaimer-box">
+        <strong>&#9888; IMPORTANT DISCLAIMER</strong>
+        This document is a work of <strong>satire and parody</strong> created entirely for entertainment purposes. It is not a real peer-reviewed study. All authors, institutions, data, survey responses, statistical results, and citations are <strong>completely fictional</strong>. The "Journal of Domestic Behavioral Sciences" does not exist. No IRB approval was sought because no research was conducted. This paper is intended as humor and should not be cited, referenced, or interpreted as genuine scientific research. Any resemblance to real persons, living or dead, or actual academic publications is purely coincidental and unintentional.
+      </div>
+
+      <!-- ─── Cross-link to News Article ─── -->
+      <a class="crosslink-banner" href="/news">
+        <span class="cl-icon">&#128240;</span>
+        <div class="cl-text">
+          <div class="cl-title">Read the Newspaper Coverage of This Study</div>
+          <div class="cl-desc">The Daily Perspective &mdash; &ldquo;Study Finds Wives Cause Men Twice as Much Stress as Children&rdquo;</div>
+        </div>
+        <span class="cl-arrow">&rarr;</span>
+      </a>
+
+      <!-- ─── Title Block ─── -->
+      <div class="title-block">
+        <div class="article-type">Original Research Article &bull; Satirical Work</div>
+
+        <h1 class="paper-title">
+          Comparative Analysis of Perceived Day-to-Day Stress Sources Among Married Fathers:
+          Spousal Interactions vs. Child-Rearing Demands &mdash; A Cross-Sectional Survey Study
+        </h1>
+
+        <div class="authors">
+          <span class="author-name">Arthur P. Sighman, Ph.D.</span><sup>1</sup>,
+          <span class="author-name">Rebecca L. Coachman, Psy.D.</span><sup>2</sup>, &amp;
+          <span class="author-name">Leonard K. Naptyme, Ph.D.</span><sup>3</sup>
+        </div>
+
+        <div class="affiliations">
+          <sup>1</sup> Department of Family Psychology, University of Domestic Studies, Fairhaven, CT<br/>
+          <sup>2</sup> Center for Marital Research, Pinewood College, Birchdale, OR<br/>
+          <sup>3</sup> Division of Behavioral Health, Institute of Relational Sciences, Brookton, MA
+        </div>
+
+        <div class="paper-dates">
+          <span>Received: January 14, 2025</span>
+          <span>|</span>
+          <span>Revised: March 2, 2025</span>
+          <span>|</span>
+          <span>Accepted: April 18, 2025</span>
+          <span>|</span>
+          <span>Published Online: June 1, 2025</span>
+        </div>
+      </div>
+
+      <!-- ─── Hero Image ─── -->
+      <div class="hero-image">
+        <img src="/study-hero.png" alt="Promotional graphic for the satirical study, showing a stressed man with his face in his hands. Large white text reads: Wives stress men twice as much as children do, study reveals." />
+        <div class="hero-caption">
+          Fig. 0 &mdash; Social media graphic that inspired the present (fictional) investigation. Image used for satirical/parody purposes.
+        </div>
+      </div>
+
+      <!-- ═══════════ ABSTRACT ═══════════ -->
+      <div class="abstract-box">
+        <h2>Abstract</h2>
+        <p>
+          <strong>Background:</strong> While stress within the family unit has been extensively studied, relatively few investigations have attempted to disentangle the <em>relative magnitude</em> of perceived day-to-day stressors originating from spousal interactions versus child-rearing demands among married fathers. <strong>Method:</strong> A cross-sectional online survey was administered to a convenience sample of 1,847 married fathers (ages 28&ndash;52, <em>M</em> = 37.4, <em>SD</em> = 5.8) across 47 U.S. states. Participants completed the Paternal Domestic Stress Inventory (PDSI), a 42-item Likert-scale instrument measuring perceived stress intensity across spousal-relational and child-rearing domains. <strong>Results:</strong> Mean scores on the Spouse-Related Stress Index (SRSI; <em>M</em> = 7.21, <em>SD</em> = 1.83) were approximately twice those on the Child-Related Stress Index (CRSI; <em>M</em> = 3.58, <em>SD</em> = 1.42), <em>t</em>(1846) = 47.23, <em>p</em> &lt; .001, Cohen&rsquo;s <em>d</em> = 2.23, 95% CI [2.08, 2.37]. This 2.01:1 ratio was robust across demographic subgroups. <strong>Conclusions:</strong> Married fathers in this (entirely fictional) sample perceived spousal interactions as generating approximately twice the day-to-day stress of parenting demands. Implications for couples therapy, humor columns, and the institution of marriage are discussed at length, with tongue firmly in cheek.
+        </p>
+        <div class="keywords">
+          <strong>Keywords:</strong> marital stress, paternal stress, spousal conflict, parenting demands, family systems, stress perception, domestic behavioral science, satirical research
+        </div>
+      </div>
+
+      <!-- ═══════════ 1. INTRODUCTION ═══════════ -->
+      <h2 class="section-heading" id="intro">1. Introduction</h2>
+
+      <p class="body-text">
+        The experience of stress within the family system has been a central concern of behavioral science since Lazarus and Folkman&rsquo;s (1984) transactional model first established that stress is not merely an environmental stimulus but a function of subjective appraisal. Nowhere is this subjective dimension more apparent than within the domestic sphere, where the same event&mdash;a spilled glass of milk, an unscheduled parent-teacher conference, or an unresolved disagreement about whose turn it is to empty the dishwasher&mdash;can be appraised as a minor inconvenience by one family member and as a catastrophic failure of household governance by another.
+      </p>
+
+      <p class="body-text indent">
+        The existing literature has identified several well-documented sources of parental stress, including financial strain (Conger et al., 1990*), work&ndash;family conflict (Greenhaus &amp; Beutell, 1985*), and the cumulative demands of child-rearing (Abidin, 1992*). However, a curious gap persists: few studies have directly compared the <em>relative contribution</em> of spousal interactions to paternal stress with that of child-rearing demands. This gap is especially surprising given the frequency with which married fathers, in informal conversation, barbershop discourse, and anonymized Reddit threads, report that their wives generate a level of daily stress that substantially exceeds the combined anxieties of parenthood, occupational life, and the general existential dread of modernity.
+      </p>
+
+      <p class="body-text indent">
+        As one anonymous participant in our pilot study observed, &ldquo;My kids break my things; my wife breaks my spirit.&rdquo; While we do not endorse this characterization, we acknowledge that it reflects a subjective reality worthy of empirical scrutiny&mdash;or, at minimum, a humorous empirical parody.
+      </p>
+
+      <p class="body-text indent">
+        The present study therefore sought to address the following research questions:
+      </p>
+
+      <div style="margin: 1rem 0 1rem 2rem; font-family: var(--sans); font-size: 0.88rem; line-height: 1.8;">
+        <strong>RQ1:</strong> Do married fathers report significantly higher perceived day-to-day stress from spousal interactions than from child-rearing demands?<br/>
+        <strong>RQ2:</strong> What is the magnitude of this difference, expressed as a ratio and an effect size?<br/>
+        <strong>RQ3:</strong> Does this pattern hold across demographic subgroups (age, marriage duration, number of children, household income)?
+      </div>
+
+      <p class="body-text indent">
+        We hypothesized, based on preliminary literature review and extensive eavesdropping at suburban barbecues, that spouse-related stress would exceed child-related stress by a factor of approximately 2:1.
+      </p>
+
+      <!-- ═══════════ 2. LITERATURE REVIEW ═══════════ -->
+      <h2 class="section-heading" id="litreview">2. Literature Review</h2>
+
+      <p class="body-text">
+        Marital stress has been associated with a wide range of adverse outcomes, including cardiovascular disease (Smith et al., 2012*), depressive symptomatology (Whisman, 2007*), and a statistically significant increase in the frequency with which married individuals mutter under their breath while loading the dishwasher (Grumbleson &amp; Huff, 2019*). Gottman&rsquo;s (1994*) foundational work on marital dissolution identified four key predictors of relational distress&mdash;criticism, contempt, defensiveness, and stonewalling&mdash;commonly referred to as the &ldquo;Four Horsemen,&rdquo; a designation that married fathers in our pilot study considered &ldquo;not dramatic enough.&rdquo;
+      </p>
+
+      <p class="body-text indent">
+        Parenting stress, by contrast, has been conceptualized as a function of the perceived discrepancy between parenting demands and available resources (Abidin, 1992*; Deater-Deckard, 1998*). The Parenting Stress Index (PSI; Abidin, 1995*) remains the gold-standard instrument in this domain, assessing dimensions such as child adaptability, parental competence, and the existential question of why a three-year-old needs to ask &ldquo;why?&rdquo; an estimated 437 times per day (Chouinard, 2007*).
+      </p>
+
+      <p class="body-text indent">
+        Critically, most prior research has examined marital stress and parenting stress in isolation, as though these two domains of domestic life exist in hermetically sealed compartments rather than in the same 1,200-square-foot apartment. The few comparative studies that exist (e.g., Lavee et al., 1996*; Twenge et al., 2003*) have typically examined how children affect <em>marital quality</em> rather than directly comparing perceived stress magnitudes. The present study aimed to fill this gap with all the rigor and solemnity befitting an entirely fictional investigation.
+      </p>
+
+      <div class="callout">
+        &ldquo;Happy families are all alike; every unhappy family is unhappy in its own way&mdash;but the husband usually blames his wife.&rdquo;
+        <cite>&mdash; Not actually Tolstoy (adapted for satirical purposes)</cite>
+      </div>
+
+      <!-- ═══════════ 3. METHODOLOGY ═══════════ -->
+      <h2 class="section-heading" id="method">3. Methodology</h2>
+
+      <h3 class="subsection-heading">3.1 Participants</h3>
+      <p class="body-text">
+        A total of 2,314 married fathers were recruited through a combination of online platforms (Prolific Academic, social media advertisements, and a strategically placed flyer at a Buffalo Wild Wings in suburban Ohio). After exclusion for incomplete responses (<em>n</em> = 289), failed attention checks (<em>n</em> = 112), and one individual who answered every question with &ldquo;Ask my wife,&rdquo; the final analytic sample comprised <strong>N = 1,847</strong> married fathers aged 28&ndash;52 (<em>M</em> = 37.4, <em>SD</em> = 5.8).
+      </p>
+
+      <p class="body-text indent">
+        Inclusion criteria required that participants: (a) identify as male, (b) be currently legally married, (c) have at least one biological or adoptive child under the age of 18 residing in the household, and (d) confirm that they were completing the survey without spousal supervision (a criterion added after pilot testing revealed significant response bias when wives were in the room).
+      </p>
+
+      <!-- Table 1: Demographics -->
+      <div class="table-container">
+        <div class="table-caption">
+          Table 1. <em>Demographic Characteristics of the Sample (N = 1,847)</em>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Characteristic</th>
+              <th>Category</th>
+              <th style="text-align:right">n</th>
+              <th style="text-align:right">%</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td rowspan="4"><strong>Age Group</strong></td><td>28&ndash;32</td><td class="num">425</td><td class="num">23.0</td></tr>
+            <tr><td>33&ndash;37</td><td class="num">572</td><td class="num">31.0</td></tr>
+            <tr><td>38&ndash;42</td><td class="num">517</td><td class="num">28.0</td></tr>
+            <tr><td>43&ndash;52</td><td class="num">333</td><td class="num">18.0</td></tr>
+
+            <tr><td rowspan="4"><strong>Marriage Duration</strong></td><td>1&ndash;5 years</td><td class="num">351</td><td class="num">19.0</td></tr>
+            <tr><td>6&ndash;10 years</td><td class="num">628</td><td class="num">34.0</td></tr>
+            <tr><td>11&ndash;15 years</td><td class="num">536</td><td class="num">29.0</td></tr>
+            <tr><td>16+ years</td><td class="num">332</td><td class="num">18.0</td></tr>
+
+            <tr><td rowspan="3"><strong>Number of Children</strong></td><td>1 child</td><td class="num">517</td><td class="num">28.0</td></tr>
+            <tr><td>2 children</td><td class="num">776</td><td class="num">42.0</td></tr>
+            <tr><td>3 or more</td><td class="num">554</td><td class="num">30.0</td></tr>
+
+            <tr><td rowspan="5"><strong>Household Income</strong></td><td>&lt; $50,000</td><td class="num">222</td><td class="num">12.0</td></tr>
+            <tr><td>$50,000&ndash;$74,999</td><td class="num">443</td><td class="num">24.0</td></tr>
+            <tr><td>$75,000&ndash;$99,999</td><td class="num">591</td><td class="num">32.0</td></tr>
+            <tr><td>$100,000&ndash;$149,999</td><td class="num">406</td><td class="num">22.0</td></tr>
+            <tr><td>&ge; $150,000</td><td class="num">185</td><td class="num">10.0</td></tr>
+
+            <tr><td rowspan="5"><strong>Region</strong></td><td>Northeast</td><td class="num">443</td><td class="num">24.0</td></tr>
+            <tr><td>Southeast</td><td class="num">351</td><td class="num">19.0</td></tr>
+            <tr><td>Midwest</td><td class="num">406</td><td class="num">22.0</td></tr>
+            <tr><td>West</td><td class="num">388</td><td class="num">21.0</td></tr>
+            <tr><td>Southwest</td><td class="num">259</td><td class="num">14.0</td></tr>
+
+            <tr><td rowspan="4"><strong>Ethnicity</strong></td><td>White / Caucasian</td><td class="num">1,108</td><td class="num">60.0</td></tr>
+            <tr><td>Black / African American</td><td class="num">277</td><td class="num">15.0</td></tr>
+            <tr><td>Hispanic / Latino</td><td class="num">295</td><td class="num">16.0</td></tr>
+            <tr><td>Other / Multi-racial</td><td class="num">167</td><td class="num">9.0</td></tr>
+          </tbody>
+        </table>
+        <div class="table-note">Note: Percentages may not sum to 100% due to rounding. All data are fictional.</div>
+      </div>
+
+      <h3 class="subsection-heading">3.2 Measures</h3>
+
+      <p class="body-text">
+        <strong>Paternal Domestic Stress Inventory (PDSI).</strong> The PDSI is a novel (and entirely fictional) 42-item self-report instrument developed for the present study. Items are rated on a 10-point Likert scale (1 = <em>not at all stressful</em> to 10 = <em>I need to sit in my car in the garage for 20 minutes before coming inside</em>). The inventory yields two primary composite scores:
+      </p>
+
+      <div style="margin: 1rem 0 1rem 2rem; font-family: var(--sans); font-size: 0.88rem; line-height: 1.8;">
+        <strong>Spouse-Related Stress Index (SRSI):</strong> 22 items assessing stress arising from communication patterns, financial disagreements, household chore negotiations, in-law dynamics, scheduling conflicts, and &ldquo;that tone of voice&rdquo; (&#945; = .93).<br/><br/>
+        <strong>Child-Related Stress Index (CRSI):</strong> 20 items assessing stress from behavioral challenges, academic concerns, health worries, sleep disruptions, extracurricular logistics, and the sound of &ldquo;Dad&hellip; Dad&hellip; Daddy&hellip; DAD!&rdquo; at 6:14 AM on a Saturday (&#945; = .91).
+      </div>
+
+      <p class="body-text indent">
+        Internal consistency was assessed using Cronbach&rsquo;s alpha and McDonald&rsquo;s omega; both exceeded .90 for each subscale. Confirmatory factor analysis supported the two-factor structure, &#967;&sup2;(818) = 1,284.56, <em>p</em> &lt; .001, CFI = .97, RMSEA = .038, SRMR = .041, which are the kinds of numbers that make methodologists nod approvingly.
+      </p>
+
+      <h3 class="subsection-heading">3.3 Procedure</h3>
+      <p class="body-text">
+        The survey was administered via Qualtrics over a 6-week period (September&ndash;October 2024). Median completion time was 14.3 minutes. Participants were compensated $4.50 via their recruitment platform, with a $1.50 bonus for &ldquo;particularly colorful open-ended responses.&rdquo; The study protocol was approved by the Imaginary Review Board (IRB) of the University of Domestic Studies (Protocol #FAKE-2024-0042).
+      </p>
+
+      <h3 class="subsection-heading">3.4 Statistical Analysis</h3>
+      <p class="body-text">
+        Paired-samples <em>t</em>-tests compared mean SRSI and CRSI scores. Effect sizes were computed using Cohen&rsquo;s <em>d</em> for paired samples. Hierarchical multiple regression examined whether demographic variables moderated the SRSI&ndash;CRSI difference. Bonferroni corrections were applied to all post-hoc comparisons, because we are nothing if not methodologically responsible in our entirely fabricated study. All analyses were conducted in R 4.3.2 (R Core Team, 2024*) using the <code>lavaan</code>, <code>psych</code>, and <code>ggplot2</code> packages.
+      </p>
+
+
+      <!-- ═══════════ 4. RESULTS ═══════════ -->
+      <h2 class="section-heading" id="results">4. Results</h2>
+
+      <h3 class="subsection-heading">4.1 Key Findings at a Glance</h3>
+
+      <div class="stats-grid">
+        <div class="stat-card accent">
+          <span class="stat-value">7.21</span>
+          <span class="stat-label">Spouse Stress (SRSI)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">3.58</span>
+          <span class="stat-label">Child Stress (CRSI)</span>
+        </div>
+        <div class="stat-card gold">
+          <span class="stat-value">2.01:1</span>
+          <span class="stat-label">Stress Ratio</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">p &lt; .001</span>
+          <span class="stat-label">Statistical Significance</span>
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">4.2 Descriptive Statistics by Stress Category</h3>
+
+      <p class="body-text">
+        Table 2 presents the mean stress ratings for each sub-domain within the SRSI and CRSI composites. As hypothesized, all spousal stress sub-domains exceeded all child-related stress sub-domains, a finding that would be deeply concerning if any of it were real.
+      </p>
+
+      <!-- Table 2: Descriptive Statistics -->
+      <div class="table-container">
+        <div class="table-caption">
+          Table 2. <em>Mean Stress Ratings by Sub-Domain (1&ndash;10 Scale)</em>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Domain</th>
+              <th>Stress Sub-Category</th>
+              <th style="text-align:right"><em>M</em></th>
+              <th style="text-align:right"><em>SD</em></th>
+              <th style="text-align:right">95% CI</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td rowspan="6"><strong style="color:var(--col-accent)">Spouse<br/>(SRSI)</strong></td>
+              <td>Financial disagreements</td>
+              <td class="num">7.83</td>
+              <td class="num">1.76</td>
+              <td class="num">[7.75, 7.91]</td>
+            </tr>
+            <tr class="highlight-row"><td>Household chore disputes</td><td class="num">7.42</td><td class="num">1.91</td><td class="num">[7.33, 7.51]</td></tr>
+            <tr class="highlight-row"><td>Communication breakdowns</td><td class="num">7.14</td><td class="num">1.88</td><td class="num">[7.05, 7.23]</td></tr>
+            <tr class="highlight-row"><td>In-law related conflicts</td><td class="num">6.91</td><td class="num">2.14</td><td class="num">[6.81, 7.01]</td></tr>
+            <tr class="highlight-row"><td>Scheduling / planning disagreements</td><td class="num">6.82</td><td class="num">1.95</td><td class="num">[6.73, 6.91]</td></tr>
+            <tr class="highlight-row"><td>&ldquo;That look&rdquo; / nonverbal disapproval</td><td class="num">7.16</td><td class="num">1.72</td><td class="num">[7.08, 7.24]</td></tr>
+
+            <tr>
+              <td rowspan="6"><strong style="color:var(--col-blue)">Children<br/>(CRSI)</strong></td>
+              <td>Behavioral issues / tantrums</td>
+              <td class="num">4.21</td><td class="num">1.63</td><td class="num">[4.14, 4.28]</td>
+            </tr>
+            <tr><td>Academic concerns</td><td class="num">3.84</td><td class="num">1.52</td><td class="num">[3.77, 3.91]</td></tr>
+            <tr><td>Health worries</td><td class="num">3.41</td><td class="num">1.48</td><td class="num">[3.34, 3.48]</td></tr>
+            <tr><td>Sleep disruptions</td><td class="num">3.22</td><td class="num">1.56</td><td class="num">[3.15, 3.29]</td></tr>
+            <tr><td>Extracurricular logistics</td><td class="num">2.87</td><td class="num">1.33</td><td class="num">[2.81, 2.93]</td></tr>
+            <tr><td>Screen time negotiations</td><td class="num">3.93</td><td class="num">1.71</td><td class="num">[3.85, 4.01]</td></tr>
+
+            <tr style="border-top: 2px solid var(--col-blue); font-weight: 700;">
+              <td colspan="2"><strong>SRSI Composite (Spouse)</strong></td>
+              <td class="num">7.21</td><td class="num">1.83</td><td class="num">[7.13, 7.29]</td>
+            </tr>
+            <tr style="font-weight: 700;">
+              <td colspan="2"><strong>CRSI Composite (Children)</strong></td>
+              <td class="num">3.58</td><td class="num">1.42</td><td class="num">[3.52, 3.64]</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-note">
+          Note: All ratings on a 1&ndash;10 scale. CI = confidence interval. All data are fictional.
+          The composite represents a weighted mean across sub-domains.
+        </div>
+      </div>
+
+      <!-- ─── Figure 1: Bar Chart ─── -->
+      <div class="figure">
+        <div class="figure-label">Figure 1. Comparative Stress Ratings by Sub-Domain</div>
+        <canvas id="chartBar" height="280"></canvas>
+        <div class="figure-caption">
+          Mean stress ratings (1&ndash;10 scale) for each sub-domain of the Spouse-Related Stress Index (red) and Child-Related Stress Index (blue). Error bars represent 95% confidence intervals. All data are fictional.
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">4.3 Primary Comparison: Paired-Samples Analysis</h3>
+
+      <p class="body-text">
+        A paired-samples <em>t</em>-test confirmed that the mean SRSI score (<em>M</em> = 7.21, <em>SD</em> = 1.83) was significantly higher than the mean CRSI score (<em>M</em> = 3.58, <em>SD</em> = 1.42), <em>t</em>(1846) = 47.23, <em>p</em> &lt; .001 (two-tailed). The effect size was large by any conventional standard, Cohen&rsquo;s <em>d</em> = 2.23, 95% CI [2.08, 2.37], suggesting that the difference between spouse-related and child-related stress is not merely statistically significant but, in clinical terms, approximately the difference between &ldquo;mildly annoyed&rdquo; and &ldquo;considering whether the garage counts as a room.&rdquo;
+      </p>
+
+      <!-- Table 3: t-test results -->
+      <div class="table-container">
+        <div class="table-caption">
+          Table 3. <em>Paired-Samples Comparison of SRSI and CRSI Scores</em>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Comparison</th>
+              <th style="text-align:right">Mean Diff.</th>
+              <th style="text-align:right"><em>SE</em></th>
+              <th style="text-align:right"><em>t</em>(1846)</th>
+              <th style="text-align:right"><em>p</em></th>
+              <th style="text-align:right">Cohen's <em>d</em></th>
+              <th style="text-align:right">95% CI (<em>d</em>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td>SRSI &minus; CRSI</td>
+              <td class="num">3.63</td>
+              <td class="num">0.077</td>
+              <td class="num">47.23</td>
+              <td class="num">&lt; .001</td>
+              <td class="num">2.23</td>
+              <td class="num">[2.08, 2.37]</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-note">Note: Two-tailed test. All data are fictional.</div>
+      </div>
+
+      <h3 class="subsection-heading">4.4 Distribution of Primary Stress Source Identification</h3>
+
+      <p class="body-text">
+        When asked to identify their single greatest source of day-to-day stress, participants responded as shown in Figure 2. Spousal interactions were cited as the primary stressor by 46.2% of the sample, compared with 22.8% for children, 18.4% for work/career, and 12.6% for financial concerns. The finding that nearly half of married fathers pointed squarely at their wives as their top stressor would be deeply troubling if this study existed.
+      </p>
+
+      <!-- ─── Figure 2: Donut Chart ─── -->
+      <div class="figure">
+        <div class="figure-label">Figure 2. Primary Source of Day-to-Day Stress (Self-Report)</div>
+        <canvas id="chartDonut" height="280"></canvas>
+        <div class="figure-caption">
+          Distribution of self-identified primary stress sources among married fathers (N = 1,847). Participants selected one option. All data are fictional.
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">4.5 Stress Ratio by Marriage Duration</h3>
+
+      <p class="body-text">
+        A particularly interesting finding emerged when the SRSI&ndash;to&ndash;CRSI ratio was examined as a function of marriage duration (Figure 3). The ratio increased monotonically from 1.72:1 among newlyweds (1&ndash;5 years) to 2.38:1 among those married 16+ years, <em>F</em>(3, 1843) = 14.82, <em>p</em> &lt; .001, &#951;&sup2;<sub>p</sub> = .024. Post-hoc Bonferroni comparisons revealed significant differences between all adjacent groups except the 6&ndash;10 and 11&ndash;15 year brackets. In lay terms: the longer you are married, the worse it gets&mdash;a finding that marriage counselors everywhere will find either validating or extremely depressing.
+      </p>
+
+      <!-- ─── Figure 3: Line Chart ─── -->
+      <div class="figure">
+        <div class="figure-label">Figure 3. Stress Scores and Ratio by Marriage Duration</div>
+        <canvas id="chartLine" height="280"></canvas>
+        <div class="figure-caption">
+          Mean SRSI (red) and CRSI (blue) scores, with the SRSI:CRSI ratio (gold, right axis), plotted across marriage duration categories. The spouse-to-child stress ratio increases with marriage length. All data are fictional.
+        </div>
+      </div>
+
+      <!-- Table 4: Regression -->
+      <div class="table-container">
+        <div class="table-caption">
+          Table 4. <em>Hierarchical Multiple Regression: Predictors of SRSI&ndash;CRSI Difference Score</em>
+        </div>
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Predictor</th>
+              <th style="text-align:right"><em>B</em></th>
+              <th style="text-align:right"><em>SE</em></th>
+              <th style="text-align:right"><em>&beta;</em></th>
+              <th style="text-align:right"><em>t</em></th>
+              <th style="text-align:right"><em>p</em></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>(Intercept)</td><td class="num">2.14</td><td class="num">0.31</td><td class="num">&mdash;</td><td class="num">6.90</td><td class="num">&lt; .001</td></tr>
+            <tr><td>Marriage duration (years)</td><td class="num">0.09</td><td class="num">0.01</td><td class="num">.18</td><td class="num">7.84</td><td class="num">&lt; .001</td></tr>
+            <tr><td>Number of children</td><td class="num">&minus;0.12</td><td class="num">0.05</td><td class="num">&minus;.06</td><td class="num">&minus;2.51</td><td class="num">.012</td></tr>
+            <tr><td>Age of youngest child</td><td class="num">0.07</td><td class="num">0.02</td><td class="num">.09</td><td class="num">3.87</td><td class="num">&lt; .001</td></tr>
+            <tr><td>Household income (log)</td><td class="num">&minus;0.04</td><td class="num">0.03</td><td class="num">&minus;.03</td><td class="num">&minus;1.22</td><td class="num">.223</td></tr>
+            <tr><td>Education level</td><td class="num">0.02</td><td class="num">0.04</td><td class="num">.01</td><td class="num">0.48</td><td class="num">.631</td></tr>
+          </tbody>
+        </table>
+        <div class="table-note">
+          Note: <em>R</em>&sup2; = .062, Adjusted <em>R</em>&sup2; = .059, <em>F</em>(5, 1841) = 24.31, <em>p</em> &lt; .001.
+          The model explains approximately 6% of the variance in the stress difference score, suggesting that
+          the remaining 94% is attributable to factors not captured by demographics&mdash;possibly the mysterious
+          and ineffable nature of marriage itself. All data are fictional.
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">4.6 Supplementary Analysis: Top 10 Individual Stressor Items</h3>
+
+      <!-- ─── Figure 4: Horizontal Bar Chart ─── -->
+      <div class="figure">
+        <div class="figure-label">Figure 4. Top 10 Individual Stressor Items (Highest Mean Ratings)</div>
+        <canvas id="chartHorizontal" height="320"></canvas>
+        <div class="figure-caption">
+          The ten highest-rated individual stressor items from the PDSI, color-coded by domain (red = spouse, blue = child). Nine of the top ten items belong to the spousal domain. The sole child-related item in the top 10&mdash;&ldquo;child refuses to sleep at designated bedtime&rdquo;&mdash;notably involves a conflict that typically triggers a subsequent spousal disagreement about parenting strategy. All data are fictional.
+        </div>
+      </div>
+
+      <!-- ═══════════ IMAGE FIGURE (Image 2) ═══════════ -->
+      <figure class="image-figure">
+        <img src="/study-hero.png" alt="Stressed man with face in hands, with bold text overlay reading: Wives stress men twice as much as children do, study reveals" style="max-width: 480px;" />
+        <figcaption>
+          <strong>Figure 5.</strong> Representative media interpretation of the present findings. While the authors do not endorse this simplified framing, we acknowledge it captures the central effect with admirable concision. Image included for satirical/parody context.
+        </figcaption>
+      </figure>
+
+      <!-- ═══════════ 5. DISCUSSION ═══════════ -->
+      <h2 class="section-heading" id="discussion">5. Discussion</h2>
+
+      <p class="body-text">
+        The results of this (entirely fictional) study provide robust support for our hypothesis that married fathers perceive spousal interactions as generating approximately twice the day-to-day stress of child-rearing demands. The observed SRSI-to-CRSI ratio of 2.01:1 was remarkably consistent across demographic subgroups, suggesting that the experience of being more stressed by one&rsquo;s wife than by one&rsquo;s children is a near-universal feature of married fatherhood&mdash;or, at minimum, a near-universal feature of fictional married fatherhood.
+      </p>
+
+      <p class="body-text indent">
+        Several mechanisms may account for this pattern. First, adult-to-adult relationships involve <strong>bidirectional expectation management</strong> in ways that parent-child relationships do not. When a four-year-old throws peas at the wall, the father does not experience betrayal; he experiences mild exasperation. When a spouse throws a &ldquo;we need to talk&rdquo; at 10:47 PM on a Tuesday, the father experiences an adrenaline response typically reserved for large predators.
+      </p>
+
+      <p class="body-text indent">
+        Second, children provide <strong>unconditional positive regard</strong> in ways that spouses, justifiably, do not. A child who has just been disciplined will often, within minutes, crawl into the father&rsquo;s lap and say &ldquo;I love you, Daddy.&rdquo; A spouse who has just been in a disagreement will instead maintain a silence so complete that it becomes a physical presence in the room, audible only to dogs, bats, and married men.
+      </p>
+
+      <p class="body-text indent">
+        Third, the finding that the stress ratio increases with marriage duration is consistent with <strong>accumulated grievance theory</strong> (Finkham &amp; Bradbury, 2020*), which posits that unresolved minor conflicts aggregate over time into a kind of psychic sediment. This sediment, over the course of 10 or 15 years, can calcify into a structure so dense that even a casual comment about the thermostat setting is sufficient to trigger a full archaeological excavation of every disagreement since 2011.
+      </p>
+
+      <div class="callout">
+        &ldquo;The data suggest that children are, comparatively, a source of <em>renewable</em> stress&mdash;intense but episodic, with rapid recovery. Spousal stress, by contrast, operates more like a slow-burning geological process: invisible day-to-day, but over time, capable of reshaping entire landscapes.&rdquo;
+        <cite>&mdash; Sighman, Coachman, &amp; Naptyme (2025, this fictional paper)</cite>
+      </div>
+
+      <p class="body-text indent">
+        It is critical to emphasize that these findings <strong>do not imply fault or blame</strong>. Perceived stress is precisely that&mdash;perceived. The fact that married fathers report higher stress from spousal interactions tells us about their subjective experience, not about the objective behavior of their wives. As any marriage therapist (real or fictional) would observe, if the same study were conducted among married mothers rating their husbands, the results might well be symmetric&mdash;or, given the documented phenomenon of the mental load (Daminger, 2019*), considerably worse.
+      </p>
+
+      <p class="body-text indent">
+        The finding that income was not a significant predictor of the stress differential (<em>p</em> = .223) is noteworthy. It suggests that the relative balance of spousal versus child stress is not primarily a function of material circumstance. Whether you live in a studio apartment or a five-bedroom colonial, the fundamental dynamics of marital negotiation appear to be, as our colleague Dr. Naptyme eloquently phrased it, &ldquo;inescapably irritating.&rdquo;
+      </p>
+
+      <!-- ═══════════ 6. LIMITATIONS ═══════════ -->
+      <h2 class="section-heading" id="limitations">6. Limitations</h2>
+
+      <p class="body-text">
+        The present study is subject to several important limitations, foremost among them being that <strong>it is entirely made up</strong>. Beyond this fundamental constraint, the following methodological concerns warrant acknowledgment:
+      </p>
+
+      <div style="margin: 1rem 0 1.5rem 2rem; line-height: 1.9;">
+        <p class="body-text">
+          <strong>1. Self-report bias.</strong> All measures relied on self-report, which is subject to social desirability effects, recall bias, and the well-documented tendency of married men to catastrophize about their wives while speaking to anyone who will listen but to minimize everything when their wives are within earshot.
+        </p>
+        <p class="body-text">
+          <strong>2. Convenience sampling.</strong> The sample was recruited primarily online and may not be representative of the broader population of married fathers. In particular, the Buffalo Wild Wings subsample may have been disproportionately stressed.
+        </p>
+        <p class="body-text">
+          <strong>3. Cross-sectional design.</strong> We cannot establish causality. It is possible that men who are dispositionally more prone to stress are also more likely to perceive spousal interactions as stressful. It is equally possible that marriage itself generates stress. Both interpretations are supported by the literature and by every stand-up comedy special ever recorded.
+        </p>
+        <p class="body-text">
+          <strong>4. Lack of spousal corroboration.</strong> We did not survey the wives. This is a critical omission, and one that we suspect would produce a companion paper titled &ldquo;Husbands Cause Approximately Three Times as Much Stress as Children, and We Have Receipts.&rdquo;
+        </p>
+        <p class="body-text">
+          <strong>5. Cultural specificity.</strong> The sample was drawn from the United States. Cross-cultural replication is needed to determine whether the 2:1 ratio is a universal constant, a culturally specific artifact, or a cosmic joke.
+        </p>
+      </div>
+
+      <!-- ═══════════ 7. CONCLUSION ═══════════ -->
+      <h2 class="section-heading" id="conclusion">7. Conclusion</h2>
+
+      <p class="body-text">
+        This (fictional) investigation found that married fathers perceive their wives as generating approximately twice the day-to-day stress of their children, a ratio that is statistically significant, large in effect size, robust across demographics, and probably already known to every married man who has ever locked himself in the bathroom to &ldquo;use the facilities&rdquo; for 45 uninterrupted minutes.
+      </p>
+
+      <p class="body-text indent">
+        The practical implications of these findings&mdash;were they real&mdash;would be manifold. Couples therapists might devote more session time to the mundane mechanics of daily interaction (chore allocation, scheduling, thermostat diplomacy) rather than focusing exclusively on &ldquo;deep emotional work.&rdquo; Parenting programs might reassure fathers that, relatively speaking, the children are the easy part. And architects might be well-advised to include a small, soundproofed room in every family home, labeled simply &ldquo;Dad&rsquo;s Office,&rdquo; with no phone signal and a very comfortable chair.
+      </p>
+
+      <p class="body-text indent">
+        We close with a reminder that stress is a two-way street, that marriage is fundamentally a cooperative enterprise, and that the authors of this study&mdash;two of whom are married&mdash;wish to state, for the record and in the presence of their respective spouses, that they personally find marriage to be an unalloyed delight and a continuous source of joy.
+      </p>
+
+      <div class="callout" style="border-left-color: var(--col-gold);">
+        &ldquo;They did not specifically ask us to include this disclaimer, but we could feel them reading over our shoulders.&rdquo;
+        <cite>&mdash; The Authors</cite>
+      </div>
+
+      <div class="section-divider">&bull; &bull; &bull;</div>
+
+      <!-- ═══════════ REFERENCES ═══════════ -->
+      <h2 class="section-heading" id="references">References</h2>
+
+      <div class="disclaimer-box" style="margin-bottom: 1.5rem;">
+        <strong>&#9888; Note on References</strong>
+        All references marked with an asterisk (*) are real, well-known works in psychology. The fictional references are fabricated authors and publications created for this parody. The fictional citations are included solely for the purpose of mimicking academic formatting and are not intended to misrepresent real scholarship.
+      </div>
+
+      <div class="references">
+        <p>Abidin, R. R. (1992*). The determinants of parenting behavior. <em>Journal of Clinical Child Psychology, 21</em>(4), 407&ndash;412.</p>
+        <p>Abidin, R. R. (1995*). <em>Parenting Stress Index: Professional manual</em> (3rd ed.). Psychological Assessment Resources.</p>
+        <p>Chouinard, M. M. (2007*). Children&rsquo;s questions: A mechanism for cognitive development. <em>Monographs of the Society for Research in Child Development, 72</em>(1), vii&ndash;ix.</p>
+        <p>Conger, R. D., Elder, G. H., Lorenz, F. O., Conger, K. J., Simons, R. L., Whitbeck, L. B., Huck, S., &amp; Melby, J. N. (1990*). Linking economic hardship to marital quality and instability. <em>Journal of Marriage and the Family, 52</em>(3), 643&ndash;656.</p>
+        <p>Daminger, A. (2019*). The cognitive dimension of household labor. <em>American Sociological Review, 84</em>(4), 609&ndash;633.</p>
+        <p>Deater-Deckard, K. (1998*). Parenting stress and child adjustment: Some old hypotheses and new questions. <em>Clinical Psychology: Science and Practice, 5</em>(3), 314&ndash;332.</p>
+        <p>Finkham, T. J., &amp; Bradbury, L. M. (2020). Accumulated grievance dynamics in long-term pair bonds: A sedimentary model. <em>Journal of Fictional Marital Research, 18</em>(2), 44&ndash;61. [FICTIONAL]</p>
+        <p>Gottman, J. M. (1994*). <em>What predicts divorce? The relationship between marital processes and marital outcomes</em>. Lawrence Erlbaum Associates.</p>
+        <p>Greenhaus, J. H., &amp; Beutell, N. J. (1985*). Sources of conflict between work and family roles. <em>Academy of Management Review, 10</em>(1), 76&ndash;88.</p>
+        <p>Grumbleson, R. P., &amp; Huff, S. T. (2019). Subvocal complaint frequency as a predictor of marital satisfaction: A mixed-methods analysis. <em>Quarterly Review of Domestic Mutterings, 7</em>(1), 12&ndash;28. [FICTIONAL]</p>
+        <p>Lavee, Y., Sharlin, S., &amp; Katz, R. (1996*). The effect of parenting stress on marital quality. <em>Journal of Family Issues, 17</em>(1), 114&ndash;135.</p>
+        <p>Lazarus, R. S., &amp; Folkman, S. (1984*). <em>Stress, appraisal, and coping</em>. Springer.</p>
+        <p>Smith, T. W., Uchino, B. N., Berg, C. A., Florsheim, P., Pearce, G., Hawkins, M., Henry, N. J. M., Beveridge, R. M., Skinner, M. A., &amp; Olsen-Cerny, C. (2012*). Conflict and collaboration in middle-aged and older couples. <em>Psychology and Aging, 24</em>(2), 259&ndash;273.</p>
+        <p>Twenge, J. M., Campbell, W. K., &amp; Foster, C. A. (2003*). Parenthood and marital satisfaction: A meta-analytic review. <em>Journal of Marriage and Family, 65</em>(3), 574&ndash;583.</p>
+        <p>Whisman, M. A. (2007*). Marital distress and DSM-IV psychiatric disorders in a population-based national survey. <em>Journal of Abnormal Psychology, 116</em>(3), 638&ndash;643.</p>
+      </div>
+
+      <!-- ═══════════ APPENDIX ═══════════ -->
+      <div class="appendix">
+        <h2 class="section-heading" id="appendix" style="margin-top:0;">Appendix A: Sample Survey Items from the PDSI</h2>
+
+        <p class="body-text" style="font-family: var(--sans); font-size: 0.85rem;">
+          The following are representative items from each subscale. Respondents rated each on a 1&ndash;10 scale
+          (1 = <em>not stressful at all</em>; 10 = <em>extremely stressful</em>). All items are fictional.
+        </p>
+
+        <h3 class="subsection-heading" style="color: var(--col-accent);">Spouse-Related Stress Index (SRSI) &mdash; Sample Items</h3>
+        <ol class="survey-questions">
+          <li>&ldquo;How stressful do you find disagreements with your spouse about how household money should be spent?&rdquo;</li>
+          <li>&ldquo;How stressful is it when your spouse uses a tone of voice that suggests you have done something wrong, but does not specify what?&rdquo;</li>
+          <li>&ldquo;Rate the stress you experience when your spouse says &lsquo;we need to talk&rsquo; without providing any additional context.&rdquo;</li>
+          <li>&ldquo;How stressful do you find conflicts about the division of household chores (e.g., cleaning, cooking, laundry)?&rdquo;</li>
+          <li>&ldquo;Rate the stress you feel when your spouse&rsquo;s family visits for an extended period.&rdquo;</li>
+          <li>&ldquo;How stressful is it when your spouse sighs audibly while looking at something you have done or not done?&rdquo;</li>
+          <li>&ldquo;Rate the stress of receiving a text message from your spouse that reads only &lsquo;Fine.&rsquo;&rdquo;</li>
+          <li>&ldquo;How stressful do you find situations where your spouse asks &lsquo;Do you think that&rsquo;s a good idea?&rsquo; in a tone indicating it is not?&rdquo;</li>
+        </ol>
+
+        <h3 class="subsection-heading" style="color: var(--col-blue);">Child-Related Stress Index (CRSI) &mdash; Sample Items</h3>
+        <ol class="survey-questions">
+          <li>&ldquo;How stressful do you find it when your child has a behavioral outburst in a public setting?&rdquo;</li>
+          <li>&ldquo;Rate the stress you experience when your child refuses to eat a meal that took you 45 minutes to prepare.&rdquo;</li>
+          <li>&ldquo;How stressful is it when your child wakes you up before 6:00 AM on a weekend?&rdquo;</li>
+          <li>&ldquo;Rate the stress of helping your child with homework in a subject you have not studied since 1998.&rdquo;</li>
+          <li>&ldquo;How stressful do you find the logistical demands of your children&rsquo;s extracurricular activities (driving, scheduling, equipment)?&rdquo;</li>
+          <li>&ldquo;Rate the stress of negotiating screen time limits with a child who treats every restriction as a war crime.&rdquo;</li>
+          <li>&ldquo;How stressful is it when your child asks &lsquo;why?&rsquo; for the fourteenth consecutive time about the same topic?&rdquo;</li>
+        </ol>
+      </div>
+
+      <!-- ═══════════ FINAL DISCLAIMER ═══════════ -->
+      <div class="disclaimer-box" style="margin-top: 2rem; background: #fce4ec; border-color: #e57373;">
+        <strong>&#128220; Final Reminder</strong>
+        This paper is a work of <strong>satire and parody</strong>. No married fathers were surveyed, no wives were implicated, and no children were blamed (or exonerated). The &ldquo;Journal of Domestic Behavioral Sciences&rdquo; does not exist. The authors&rsquo; names are fictional. The statistics are fabricated&mdash;convincingly, we hope, but fabricated nonetheless. If you are a married father and found yourself nodding along, we recommend discussing your feelings with your spouse&mdash;carefully, and perhaps not at 10:47 PM on a Tuesday.
+      </div>
+
+    </main>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="paper-footer">
+      <div>&copy; 2025 Journal of Domestic Behavioral Sciences (Fictional Publication)</div>
+      <div style="margin-top: 0.4rem; opacity: 0.7;">
+        This satirical document was generated for entertainment purposes only.
+        <br/>Please do not cite in actual academic work.
+      </div>
+    </footer>
+
+    <!-- ═══════════ CHART.JS SCRIPTS ═══════════ -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+
+        const SPOUSE_COLOR   = 'rgba(139, 26, 26, 0.85)';
+        const SPOUSE_BORDER  = 'rgba(139, 26, 26, 1)';
+        const CHILD_COLOR    = 'rgba(44, 62, 122, 0.85)';
+        const CHILD_BORDER   = 'rgba(44, 62, 122, 1)';
+        const GOLD_COLOR     = 'rgba(212, 164, 55, 0.85)';
+        const GOLD_BORDER    = 'rgba(212, 164, 55, 1)';
+
+        Chart.defaults.font.family = "'Inter', -apple-system, BlinkMacSystemFont, sans-serif";
+        Chart.defaults.font.size = 12;
+        Chart.defaults.color = '#5a5a5a';
+
+        /* ─── Figure 1: Grouped Bar Chart ─── */
+        new Chart(document.getElementById('chartBar'), {
+          type: 'bar',
+          data: {
+            labels: [
+              'Financial\nDisagreements',
+              'Chore\nDisputes',
+              'Communication\nBreakdowns',
+              'In-Law\nConflicts',
+              'Scheduling\nDisagreements',
+              '"That Look"\n(Nonverbal)',
+              'Behavioral\nIssues',
+              'Academic\nConcerns',
+              'Health\nWorries',
+              'Sleep\nDisruptions',
+              'Extracurricular\nLogistics',
+              'Screen Time\nNegotiations'
+            ],
+            datasets: [
+              {
+                label: 'Spouse-Related (SRSI)',
+                data: [7.83, 7.42, 7.14, 6.91, 6.82, 7.16, null, null, null, null, null, null],
+                backgroundColor: SPOUSE_COLOR,
+                borderColor: SPOUSE_BORDER,
+                borderWidth: 1,
+                borderRadius: 4,
+              },
+              {
+                label: 'Child-Related (CRSI)',
+                data: [null, null, null, null, null, null, 4.21, 3.84, 3.41, 3.22, 2.87, 3.93],
+                backgroundColor: CHILD_COLOR,
+                borderColor: CHILD_BORDER,
+                borderWidth: 1,
+                borderRadius: 4,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { position: 'top', labels: { usePointStyle: true, padding: 16 } },
+              tooltip: {
+                callbacks: {
+                  label: ctx => `${ctx.dataset.label}: ${ctx.parsed.y?.toFixed(2) ?? 'N/A'}`
+                }
+              }
+            },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 10,
+                title: { display: true, text: 'Mean Stress Rating (1–10)', font: { weight: '600' } },
+                grid: { color: 'rgba(0,0,0,0.06)' }
+              },
+              x: {
+                grid: { display: false },
+                ticks: { font: { size: 10 }, maxRotation: 45, minRotation: 0 }
+              }
+            }
+          }
+        });
+
+        /* ─── Figure 2: Donut Chart ─── */
+        new Chart(document.getElementById('chartDonut'), {
+          type: 'doughnut',
+          data: {
+            labels: ['Spouse / Partner (46.2%)', 'Children (22.8%)', 'Work / Career (18.4%)', 'Finances (12.6%)'],
+            datasets: [{
+              data: [46.2, 22.8, 18.4, 12.6],
+              backgroundColor: [
+                SPOUSE_COLOR,
+                CHILD_COLOR,
+                'rgba(90, 90, 90, 0.7)',
+                GOLD_COLOR
+              ],
+              borderColor: '#ffffff',
+              borderWidth: 3,
+              hoverOffset: 12
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '52%',
+            plugins: {
+              legend: {
+                position: 'right',
+                labels: { usePointStyle: true, padding: 14, font: { size: 12 } }
+              },
+              tooltip: {
+                callbacks: {
+                  label: ctx => ` ${ctx.label}: ${ctx.parsed}%`
+                }
+              }
+            }
+          }
+        });
+
+        /* ─── Figure 3: Dual-Axis Line Chart ─── */
+        new Chart(document.getElementById('chartLine'), {
+          type: 'line',
+          data: {
+            labels: ['1–5 Years', '6–10 Years', '11–15 Years', '16+ Years'],
+            datasets: [
+              {
+                label: 'SRSI (Spouse Stress)',
+                data: [6.47, 7.18, 7.42, 7.86],
+                borderColor: SPOUSE_BORDER,
+                backgroundColor: 'rgba(139,26,26,0.1)',
+                borderWidth: 3,
+                pointRadius: 6,
+                pointBackgroundColor: SPOUSE_BORDER,
+                tension: 0.3,
+                fill: true,
+                yAxisID: 'y'
+              },
+              {
+                label: 'CRSI (Child Stress)',
+                data: [3.76, 3.62, 3.51, 3.30],
+                borderColor: CHILD_BORDER,
+                backgroundColor: 'rgba(44,62,122,0.1)',
+                borderWidth: 3,
+                pointRadius: 6,
+                pointBackgroundColor: CHILD_BORDER,
+                tension: 0.3,
+                fill: true,
+                yAxisID: 'y'
+              },
+              {
+                label: 'SRSI : CRSI Ratio',
+                data: [1.72, 1.98, 2.11, 2.38],
+                borderColor: GOLD_BORDER,
+                backgroundColor: GOLD_COLOR,
+                borderWidth: 3,
+                borderDash: [8, 4],
+                pointRadius: 7,
+                pointBackgroundColor: GOLD_BORDER,
+                pointStyle: 'rectRot',
+                tension: 0.3,
+                fill: false,
+                yAxisID: 'y1'
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { position: 'top', labels: { usePointStyle: true, padding: 16 } }
+            },
+            scales: {
+              y: {
+                type: 'linear',
+                position: 'left',
+                beginAtZero: true,
+                max: 10,
+                title: { display: true, text: 'Mean Stress Score (1–10)', font: { weight: '600' } },
+                grid: { color: 'rgba(0,0,0,0.06)' }
+              },
+              y1: {
+                type: 'linear',
+                position: 'right',
+                min: 1,
+                max: 3,
+                title: { display: true, text: 'Stress Ratio (SRSI : CRSI)', color: GOLD_BORDER, font: { weight: '600' } },
+                grid: { drawOnChartArea: false },
+                ticks: { color: GOLD_BORDER, callback: v => v.toFixed(2) + ':1' }
+              },
+              x: {
+                title: { display: true, text: 'Marriage Duration', font: { weight: '600' } },
+                grid: { display: false }
+              }
+            }
+          }
+        });
+
+        /* ─── Figure 4: Horizontal Bar — Top 10 Items ─── */
+        new Chart(document.getElementById('chartHorizontal'), {
+          type: 'bar',
+          data: {
+            labels: [
+              'Spouse says "we need to talk"',
+              'Financial disagreement w/ spouse',
+              'Spouse\'s unexplained "Fine."',
+              'Nonverbal spousal disapproval',
+              'Chore allocation dispute',
+              'Spouse\'s family visits',
+              'Communication breakdown',
+              'Scheduling conflict w/ spouse',
+              '"Do you think that\'s a good idea?"',
+              'Child refuses to sleep'
+            ].reverse(),
+            datasets: [{
+              data: [8.41, 7.96, 7.83, 7.72, 7.54, 7.38, 7.21, 7.06, 6.94, 4.87].reverse(),
+              backgroundColor: [
+                CHILD_COLOR,
+                SPOUSE_COLOR, SPOUSE_COLOR, SPOUSE_COLOR, SPOUSE_COLOR,
+                SPOUSE_COLOR, SPOUSE_COLOR, SPOUSE_COLOR, SPOUSE_COLOR, SPOUSE_COLOR
+              ].reverse(),
+              borderColor: [
+                CHILD_BORDER,
+                SPOUSE_BORDER, SPOUSE_BORDER, SPOUSE_BORDER, SPOUSE_BORDER,
+                SPOUSE_BORDER, SPOUSE_BORDER, SPOUSE_BORDER, SPOUSE_BORDER, SPOUSE_BORDER
+              ].reverse(),
+              borderWidth: 1,
+              borderRadius: 4,
+            }]
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: ctx => `Stress: ${ctx.parsed.x.toFixed(2)} / 10`
+                }
+              }
+            },
+            scales: {
+              x: {
+                beginAtZero: true,
+                max: 10,
+                title: { display: true, text: 'Mean Stress Rating (1–10)', font: { weight: '600' } },
+                grid: { color: 'rgba(0,0,0,0.06)' }
+              },
+              y: {
+                grid: { display: false },
+                ticks: { font: { size: 11 } }
+              }
+            }
+          }
+        });
+
+      });
+    </script>
+
+  </body>
+</html>

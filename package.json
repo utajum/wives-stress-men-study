@@ -1,0 +1,16 @@
+{
+  "name": "wives-stress-men-study",
+  "version": "1.0.0",
+  "description": "Satirical/parody academic study and news article: Wives Stress Men Twice as Much as Children Do",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^6.4.5"
+  }
+}

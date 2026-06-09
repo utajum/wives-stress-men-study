@@ -1,0 +1,401 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Wives Stress Men Twice as Much as Children — Satirical Study">
+
+<style>
+  /* ═══ Reset ═══ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ff: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --ff-serif: 'Lora', Georgia, serif;
+    --c-bg: #0f0f0f;
+    --c-surface: #1a1a1a;
+    --c-surface2: #242424;
+    --c-text: #f0f0f0;
+    --c-muted: #888;
+    --c-accent: #ef4444;
+    --c-accent-glow: rgba(239, 68, 68, 0.25);
+    --c-blue: #3b82f6;
+    --c-blue-glow: rgba(59, 130, 246, 0.2);
+    --c-gold: #f59e0b;
+    --c-border: #2a2a2a;
+    --max-w: 980px;
+    --radius: 12px;
+  }
+
+  body {
+    font-family: var(--ff);
+    background: var(--c-bg);
+    color: var(--c-text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  /* ═══ Satire bar ═══ */
+  .satire-bar {
+    background: repeating-linear-gradient(-45deg, #f59e0b, #f59e0b 10px, #fbbf24 10px, #fbbf24 20px);
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #1a1a1a;
+  }
+
+  /* ═══ Hero ═══ */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 60px 24px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url('/study-hero.png') center/cover no-repeat;
+    filter: brightness(0.25) blur(6px);
+    transform: scale(1.1);
+    z-index: 0;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(15,15,15,0.3) 0%, rgba(15,15,15,0.95) 100%);
+    z-index: 1;
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    text-align: center;
+    max-width: 720px;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: var(--c-accent);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5.5vw, 3.4rem);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+  }
+  .hero h1 .accent { color: var(--c-accent); }
+  .hero h1 .blue { color: var(--c-blue); }
+  .hero-sub {
+    font-family: var(--ff-serif);
+    font-size: 1.15rem;
+    color: var(--c-muted);
+    max-width: 560px;
+    margin: 0 auto 36px;
+    line-height: 1.6;
+    font-style: italic;
+  }
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+  .hero-stat {
+    text-align: center;
+  }
+  .hero-stat .num {
+    font-size: 2.4rem;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .hero-stat .num.red { color: var(--c-accent); }
+  .hero-stat .num.blue { color: var(--c-blue); }
+  .hero-stat .num.gold { color: var(--c-gold); }
+  .hero-stat .label {
+    font-size: 0.68rem;
+    color: var(--c-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 4px;
+  }
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-family: var(--ff);
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-news {
+    background: var(--c-accent);
+    color: #fff;
+    box-shadow: 0 4px 20px var(--c-accent-glow);
+  }
+  .btn-news:hover { box-shadow: 0 8px 30px var(--c-accent-glow); }
+  .btn-paper {
+    background: var(--c-surface2);
+    color: #fff;
+    border: 1px solid var(--c-border);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  }
+  .btn-paper:hover { box-shadow: 0 8px 30px var(--c-blue-glow); border-color: var(--c-blue); }
+  .btn .icon { font-size: 1.2rem; }
+
+  /* ═══ Cards Section ═══ */
+  .cards-section {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+  .section-label {
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--c-muted);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 48px;
+    letter-spacing: -0.02em;
+  }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+  }
+  @media (max-width: 500px) {
+    .cards-grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius);
+    padding: 32px 28px 28px;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    text-decoration: none;
+    color: inherit;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+  }
+  .card.news:hover { border-color: var(--c-accent); }
+  .card.paper:hover { border-color: var(--c-blue); }
+  .card-icon {
+    width: 48px; height: 48px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+  .card.news .card-icon { background: rgba(239,68,68,0.12); }
+  .card.paper .card-icon { background: rgba(59,130,246,0.12); }
+  .card-tag {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .card.news .card-tag { color: var(--c-accent); }
+  .card.paper .card-tag { color: var(--c-blue); }
+  .card h3 {
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 10px;
+  }
+  .card p {
+    font-size: 0.88rem;
+    color: var(--c-muted);
+    line-height: 1.55;
+    flex: 1;
+    margin-bottom: 20px;
+  }
+  .card-features {
+    list-style: none;
+    font-size: 0.78rem;
+    color: var(--c-muted);
+    border-top: 1px solid var(--c-border);
+    padding-top: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .card-features li::before {
+    content: '\2713 ';
+    color: var(--c-accent);
+    font-weight: 700;
+  }
+  .card.paper .card-features li::before { color: var(--c-blue); }
+
+  /* ═══ Disclaimer ═══ */
+  .disclaimer-section {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+    text-align: center;
+  }
+  .disclaimer-box {
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    border-radius: var(--radius);
+    padding: 24px;
+    font-size: 0.82rem;
+    color: #ccc;
+    line-height: 1.6;
+  }
+  .disclaimer-box strong { color: var(--c-gold); }
+
+  /* ═══ Footer ═══ */
+  footer {
+    border-top: 1px solid var(--c-border);
+    text-align: center;
+    padding: 24px;
+    font-size: 0.72rem;
+    color: #555;
+  }
+</style>
+
+<!-- Satire bar -->
+<div class="satire-bar">
+  &#9888; Satire / Parody &mdash; All content is fictional and created for entertainment only &#9888;
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">Fictional Satirical Research</div>
+    <h1>
+      Wives Stress Men<br/>
+      <span class="accent">Twice</span> as Much<br/>
+      as <span class="blue">Children</span> Do
+    </h1>
+    <p class="hero-sub">
+      A completely fictional academic study and its equally fictional newspaper coverage,
+      crafted with real statistical formatting and delivered with tongue firmly in cheek.
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="num red">7.21</div>
+        <div class="label">Spouse Stress</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num blue">3.58</div>
+        <div class="label">Child Stress</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num gold">2.01:1</div>
+        <div class="label">The Ratio</div>
+      </div>
+    </div>
+    <div class="hero-actions">
+      <a href="/news" class="btn btn-news">
+        <span class="icon">&#128240;</span>
+        Read the News Article
+      </a>
+      <a href="/study" class="btn btn-paper">
+        <span class="icon">&#128220;</span>
+        Read the Full Paper
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Cards -->
+<section class="cards-section">
+  <div class="section-label">Two ways to experience the study</div>
+  <h2 class="section-title">Choose Your Format</h2>
+  <div class="cards-grid">
+
+    <a href="/news" class="card news">
+      <div class="card-icon">&#128240;</div>
+      <div class="card-tag">The Daily Perspective</div>
+      <h3>Newspaper Article</h3>
+      <p>
+        A modern news-website-style article reporting on the fictional study.
+        Complete with journalist byline, expert quotes, pull quotes, infographic
+        charts, methodology sidebar, and trending headlines.
+      </p>
+      <ul class="card-features">
+        <li>News layout</li>
+        <li>Expert quotes</li>
+        <li>3 infographics</li>
+        <li>Share buttons</li>
+        <li>Trending sidebar</li>
+        <li>Quick-facts card</li>
+      </ul>
+    </a>
+
+    <a href="/study" class="card paper">
+      <div class="card-icon">&#128220;</div>
+      <div class="card-tag">Journal of Domestic Behavioral Sciences</div>
+      <h3>Academic Research Paper</h3>
+      <p>
+        The full peer-reviewed-style journal article with formal academic structure:
+        abstract, literature review, methodology, results with tables and charts,
+        discussion, limitations, references, and appendix.
+      </p>
+      <ul class="card-features">
+        <li>Journal format</li>
+        <li>4 data tables</li>
+        <li>4 Chart.js figures</li>
+        <li>p-values &amp; CIs</li>
+        <li>References</li>
+        <li>Survey appendix</li>
+      </ul>
+    </a>
+
+  </div>
+</section>
+
+<!-- Disclaimer -->
+<section class="disclaimer-section">
+  <div class="disclaimer-box">
+    <strong>&#9888; Satire / Parody Disclaimer</strong><br/>
+    Everything on this site is <strong>completely fictional</strong> and created for
+    <strong>entertainment purposes only</strong>. No real study was conducted. All authors,
+    institutions, data, survey responses, statistical results, quotes, and citations are
+    fabricated. "The Daily Perspective" and "Journal of Domestic Behavioral Sciences" do not exist.
+    This content should not be cited, shared as fact, or interpreted as real research or journalism.
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 &mdash; Satirical project. All rights imagined. Not a real study.
+</footer>
+
+</Layout>
