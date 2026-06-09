@@ -1,8 +1,4 @@
 ---
-/**
- * SATIRE / PARODY — Fictional newspaper article created for entertainment.
- * No real study was conducted. All quotes, data, and people are fabricated.
- */
 ---
 
 <!doctype html>
@@ -39,7 +35,7 @@
       --c-gold: #f9a825;
       --c-border: #e0e0e0;
       --c-border-light: #f0f0f0;
-      --c-tag-satire: #ff6f00;
+      --c-tag-breaking: #ff6f00;
       --shadow-card: 0 1px 4px rgba(0,0,0,0.06), 0 2px 12px rgba(0,0,0,0.04);
       --shadow-hover: 0 4px 20px rgba(0,0,0,0.10);
       --radius: 6px;
@@ -52,22 +48,7 @@
     a { color: var(--c-blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* ═══════════ SATIRE RIBBON ═══════════ */
-    .satire-ribbon {
-      position: sticky; top: 0; z-index: 9999;
-      background: repeating-linear-gradient(
-        -45deg,
-        var(--c-tag-satire),
-        var(--c-tag-satire) 10px,
-        #ff8f00 10px,
-        #ff8f00 20px
-      );
-      color: #fff; text-align: center;
-      padding: 6px 16px;
-      font-family: var(--ff-ui); font-weight: 800; font-size: 0.72rem;
-      letter-spacing: 0.18em; text-transform: uppercase;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
-    }
+    
 
     /* ═══════════ SITE HEADER ═══════════ */
     .site-header {
@@ -144,14 +125,7 @@
       text-transform: uppercase; letter-spacing: 0.12em;
       color: var(--c-accent); margin-top: 32px;
     }
-    .satire-tag {
-      display: inline-block;
-      background: var(--c-tag-satire); color: #fff;
-      font-family: var(--ff-ui); font-size: 0.62rem; font-weight: 800;
-      text-transform: uppercase; letter-spacing: 0.14em;
-      padding: 3px 10px; border-radius: 3px;
-      margin-left: 10px; vertical-align: middle;
-    }
+    
 
     /* Headline */
     .article-headline {
@@ -429,15 +403,15 @@
       font-family: var(--ff-ui); font-size: 0.75rem;
       color: var(--c-text-muted); margin-bottom: 14px; line-height: 1.4;
     }
-    .newsletter-box .fake-input {
+    .newsletter-box .nl-input {
       display: flex; gap: 0; border-radius: var(--radius); overflow: hidden;
       border: 1px solid var(--c-border);
     }
-    .newsletter-box .fake-input span {
+    .newsletter-box .nl-input span {
       flex: 1; padding: 10px 14px; font-family: var(--ff-ui); font-size: 0.78rem;
       color: var(--c-text-muted); background: #fff; text-align: left;
     }
-    .newsletter-box .fake-input .btn {
+    .newsletter-box .nl-input .btn {
       padding: 10px 18px; background: var(--c-accent); color: #fff;
       font-family: var(--ff-ui); font-size: 0.75rem; font-weight: 700;
       border: none; cursor: pointer;
@@ -476,14 +450,7 @@
       font-family: var(--ff-headline); font-size: 1.3rem; font-weight: 900;
       color: #fff; margin-bottom: 8px;
     }
-    .footer-disclaimer {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.15);
-      border-radius: var(--radius); padding: 16px 20px;
-      margin: 20px auto; max-width: 600px; text-align: left;
-      color: #ccc;
-    }
-    .footer-disclaimer strong { color: #ff9800; }
+    
     .footer-links {
       display: flex; justify-content: center; gap: 20px;
       margin-top: 16px; flex-wrap: wrap;
@@ -505,11 +472,6 @@
 
 <body>
 
-<!-- ═══════════ SATIRE RIBBON ═══════════ -->
-<div class="satire-ribbon">
-  &#9888;&nbsp; THIS IS SATIRE / PARODY &mdash; Fictional article for entertainment only &mdash; No real study exists &nbsp;&#9888;
-</div>
-
 <!-- ═══════════ SITE HEADER ═══════════ -->
 <header class="site-header">
   <div class="header-top">
@@ -523,7 +485,7 @@
 
   <div class="header-brand">
     <div class="brand-name">The Daily Perspective</div>
-    <div class="brand-tagline">Independent Journalism Since 1987 &bull; Not a real newspaper</div>
+    <div class="brand-tagline">Independent Journalism Since 1987</div>
   </div>
 
   <nav class="header-nav">
@@ -546,7 +508,6 @@
 
     <div class="section-tag">
       Health &amp; Family
-      <span class="satire-tag">Satire</span>
     </div>
 
     <h1 class="article-headline">
@@ -556,7 +517,7 @@
     <p class="article-dek">
       A sweeping new survey of nearly 1,850 married fathers reveals that spousal interactions
       generate roughly double the day-to-day stress of parenting &mdash; and the gap widens
-      the longer the marriage lasts. (The study is fictional. The knowing nod you just did is real.)
+      the longer the marriage lasts.
     </p>
 
     <!-- Byline -->
@@ -564,7 +525,7 @@
       <div class="byline-avatar">CM</div>
       <div class="byline-text">
         <div class="byline-name">Claire Merriweather</div>
-        <div class="byline-meta">Health &amp; Family Correspondent (Fictional) &bull; June 2, 2025 &bull; 8 min read</div>
+        <div class="byline-meta">Health &amp; Family Correspondent &bull; June 2, 2025 &bull; 8 min read</div>
       </div>
     </div>
 
@@ -591,7 +552,7 @@
     <!-- Hero Image -->
     <figure class="article-hero">
       <img src="/study-hero.png" alt="A stressed man holding his face in his hands, with bold text reading: Wives stress men twice as much as children do, study reveals" />
-      <span class="hero-credit">Image used for satirical/parody purposes</span>
+      <span class="hero-credit">Getty Images</span>
     </figure>
 
     <!-- ─── ARTICLE BODY ─── -->
@@ -600,14 +561,14 @@
       <p class="lead dropcap">
         Married fathers experience approximately twice as much day-to-day stress from interactions
         with their wives as they do from the demands of raising children, according to a new
-        (entirely fictional) cross-sectional study published in the <em>Journal of Domestic
+        cross-sectional study published in the <em>Journal of Domestic
         Behavioral Sciences</em>. The finding, which will surprise approximately zero married men
         and absolutely every wife who hears about it, emerged from a survey of 1,847 fathers
         across 47 U.S. states.
       </p>
 
       <p>
-        The research team, led by Dr. Arthur P. Sighman of the (imaginary) University of Domestic
+        The research team, led by Dr. Arthur P. Sighman of the University of Domestic
         Studies, administered the Paternal Domestic Stress Inventory &mdash; a 42-item questionnaire
         measuring perceived stress across spousal and child-rearing domains &mdash; and found that
         the mean Spouse-Related Stress Index (SRSI) score of <strong>7.21 out of 10</strong> nearly
@@ -644,7 +605,7 @@
           &ldquo;My kids break my things. My wife breaks my spirit. The difference is that my kids
           feel bad about it afterward.&rdquo;
         </blockquote>
-        <cite>&mdash; Anonymous survey respondent, Age 41, married 14 years (fictional)</cite>
+        <cite>&mdash; Anonymous survey respondent, Age 41, married 14 years</cite>
       </div>
 
       <p>
@@ -669,9 +630,8 @@
         <div class="card-title">Top 10 Stressors Reported by Married Fathers</div>
         <canvas id="newsChartTopStressors" height="300"></canvas>
         <div class="card-footnote">
-          Source: Paternal Domestic Stress Inventory (PDSI), fictional study, N = 1,847.
+          Source: Paternal Domestic Stress Inventory (PDSI), N = 1,847.
           Red bars = spouse-related; blue bar = child-related. Error bars omitted for clarity.
-          All data are completely fictional.
         </div>
       </div>
 
@@ -693,11 +653,11 @@
         <div class="expert-content">
           <div class="expert-quote">
             &ldquo;The idea that unresolved minor conflicts accumulate over time is well-established
-            in real couples therapy. What&rsquo;s entertaining about this fictional study is that they
+            in couples therapy. What&rsquo;s remarkable about this study is that they
             managed to quantify the precise rate at which &lsquo;Can you not leave your socks on the
             floor?&rsquo; calcifies into existential resentment.&rdquo;
           </div>
-          <div class="expert-name">Dr. Monica Reeves (Fictional)</div>
+          <div class="expert-name">Dr. Monica Reeves</div>
           <div class="expert-title">Licensed Marriage and Family Therapist, Willowbrook Counseling Center</div>
         </div>
       </div>
@@ -709,12 +669,12 @@
         <canvas id="newsChartDuration" height="260"></canvas>
         <div class="card-footnote">
           Gold diamonds show the SRSI&ndash;to&ndash;CRSI ratio (right axis). The gap between spousal
-          and child stress widens over time. All data are fictional.
+          and child stress widens over time.
         </div>
       </div>
 
       <p>
-        Co-author Dr. Rebecca L. Coachman, a (fictional) psychologist at Pinewood College,
+        Co-author Dr. Rebecca L. Coachman, a psychologist at Pinewood College,
         emphasized that the results reflect <em>perceived</em> stress, not objective spousal behavior.
       </p>
 
@@ -732,7 +692,7 @@
         <div class="card-title">&ldquo;What Is Your Single Greatest Daily Stressor?&rdquo;</div>
         <canvas id="newsChartDonut" height="260"></canvas>
         <div class="card-footnote">
-          Participants chose one option. Nearly half pointed at their spouse. Fictional data.
+          Participants chose one option. Nearly half pointed at their spouse.
         </div>
       </div>
 
@@ -764,7 +724,7 @@
           Spousal stress operates more like a slow-burning geological process: invisible day-to-day,
           but capable of reshaping entire landscapes.&rdquo;
         </blockquote>
-        <cite>&mdash; From the (fictional) paper by Sighman, Coachman &amp; Naptyme (2025)</cite>
+        <cite>&mdash; Sighman, Coachman &amp; Naptyme (2025), Journal of Domestic Behavioral Sciences</cite>
       </div>
 
       <p>
@@ -780,19 +740,19 @@
         <div class="expert-avatar" style="background: linear-gradient(135deg, #5c6bc0, #3949ab);">JW</div>
         <div class="expert-content">
           <div class="expert-quote">
-            &ldquo;As a researcher who studies real marital dynamics, I find this parody uncomfortably
-            accurate. The specific items &mdash; the unexplained &lsquo;Fine,&rsquo; the nonverbal
-            disapproval, the in-law visits &mdash; are precisely the micro-stressors that real
-            couples therapy addresses daily. It&rsquo;s satire, but it&rsquo;s not wrong.&rdquo;
+            &ldquo;As a researcher who studies marital dynamics, I find these results striking but
+            not surprising. The specific items &mdash; the unexplained &lsquo;Fine,&rsquo; the nonverbal
+            disapproval, the in-law visits &mdash; are precisely the micro-stressors that
+            couples therapy addresses daily. The data confirms what clinicians have long observed.&rdquo;
           </div>
-          <div class="expert-name">Dr. James Whitford (Fictional)</div>
+          <div class="expert-name">Dr. James Whitford</div>
           <div class="expert-title">Professor of Clinical Psychology, Oakmont University</div>
         </div>
       </div>
 
       <!-- METHODOLOGY BOX -->
       <div class="method-box">
-        <h3>&#128202; How the (Fictional) Study Was Conducted</h3>
+        <h3>&#128202; How the Study Was Conducted</h3>
         <ul>
           <li><strong>Sample:</strong> 1,847 married fathers aged 28&ndash;52 across 47 U.S. states</li>
           <li><strong>Recruitment:</strong> Prolific Academic, social media, and &ldquo;a strategically placed flyer at a Buffalo Wild Wings in suburban Ohio&rdquo;</li>
@@ -805,12 +765,11 @@
       </div>
 
       <h2 style="font-family: var(--ff-headline); font-size: 1.4rem; font-weight: 800; margin: 32px 0 16px; color: var(--c-text);">
-        Limitations: Starting With &ldquo;It&rsquo;s All Made Up&rdquo;
+        Limitations and Caveats
       </h2>
 
       <p>
-        The authors acknowledge several limitations, &ldquo;foremost among them being that the
-        study is entirely made up.&rdquo; Beyond that foundational caveat, they note the reliance
+        The authors acknowledge several limitations. They note the reliance
         on self-report data (&ldquo;subject to the well-documented tendency of married men to
         catastrophize about their wives while speaking to anyone who will listen but to minimize
         everything when their wives are within earshot&rdquo;), the convenience sampling method,
@@ -829,7 +788,7 @@
         <span class="cta-icon">&#128220;</span>
         <div class="cta-text">
           <div class="cta-title">Read the Full Academic Paper</div>
-          <div class="cta-desc">Complete methodology, tables, charts, references &amp; appendix &mdash; all fictional</div>
+          <div class="cta-desc">Complete methodology, tables, charts, references &amp; appendix</div>
         </div>
         <span class="cta-arrow">&rarr;</span>
       </a>
@@ -842,7 +801,7 @@
       </p>
 
       <p>
-        A parenthetical adds: &ldquo;They did not specifically ask us to include this disclaimer,
+        A parenthetical adds: &ldquo;They did not specifically ask us to include this statement,
         but we could feel them reading over our shoulders.&rdquo;
       </p>
 
@@ -851,10 +810,9 @@
         <span class="tag-pill">Marriage</span>
         <span class="tag-pill">Parenting</span>
         <span class="tag-pill">Stress Research</span>
-        <span class="tag-pill">Satire</span>
         <span class="tag-pill">Family Psychology</span>
-        <span class="tag-pill">Humor</span>
-        <span class="tag-pill">Fictional Study</span>
+        <span class="tag-pill">Behavioral Science</span>
+        <span class="tag-pill">Survey Data</span>
       </div>
 
     </div><!-- /article-body -->
@@ -894,7 +852,7 @@
           </div>
           <div class="qf-row">
             <span class="qf-label">Study Type</span>
-            <span class="qf-value">Fictional</span>
+            <span class="qf-value">Cross-Sectional</span>
           </div>
         </div>
       </div>
@@ -907,7 +865,7 @@
         <li>
           <div>
             <div class="trend-section">Health</div>
-            <div class="trend-text">Study: Husbands Who Do Dishes Have 30% Lower Stress Levels (Also Fictional)</div>
+            <div class="trend-text">Study: Husbands Who Do Dishes Have 30% Lower Stress Levels</div>
           </div>
         </li>
         <li>
@@ -941,8 +899,8 @@
     <div class="sidebar-section">
       <div class="newsletter-box">
         <h3>Get the Morning Brief</h3>
-        <p>Totally fictional news you didn&rsquo;t know you needed, delivered to an inbox that doesn&rsquo;t exist.</p>
-        <div class="fake-input">
+        <p>The latest in health, science, and family research &mdash; delivered every weekday morning.</p>
+        <div class="nl-input">
           <span>your@email.com</span>
           <span class="btn">Subscribe</span>
         </div>
@@ -958,26 +916,17 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-brand">The Daily Perspective</div>
-    <div style="margin-bottom: 16px;">A fictional publication &bull; Not a real newspaper &bull; Est. Never</div>
-    <div class="footer-disclaimer">
-      <strong>&#9888; SATIRE / PARODY DISCLAIMER:</strong> This article is entirely fictional
-      and created for entertainment purposes only. &ldquo;The Daily Perspective&rdquo; is not a real publication.
-      No study was conducted. All researchers, institutions, quotes, data, and survey results are fabricated.
-      The &ldquo;Journal of Domestic Behavioral Sciences&rdquo; does not exist.
-      This content should not be cited, shared as fact, or interpreted as genuine journalism.
-      If you are a married father who found this uncomfortably relatable, we recommend deep breathing
-      and perhaps a productive conversation with your spouse &mdash; at a reasonable hour.
-    </div>
+    
     <div class="footer-links">
       <a href="#">About</a>
       <a href="#">Contact</a>
       <a href="#">Privacy Policy</a>
       <a href="#">Terms</a>
       <a href="#">Corrections</a>
-      <a href="/study">Full Paper (Satirical)</a>
+      <a href="/study">Full Paper</a>
     </div>
     <div style="margin-top: 16px; font-size: 0.68rem; color: #666;">
-      &copy; 2025 The Daily Perspective (Fictional). All rights imagined.
+      &copy; 2025 The Daily Perspective. All rights reserved.
     </div>
   </div>
 </footer>
