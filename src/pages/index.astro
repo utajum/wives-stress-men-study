@@ -1,401 +1,596 @@
 ---
-import Layout from '../layouts/Layout.astro';
+/**
+ * Front page — The Daily Perspective newspaper layout
+ * Matches the design system of /news
+ */
 ---
 
-<Layout title="Wives Stress Men Twice as Much as Children — Satirical Study">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Daily Perspective — Wives Stress Men Twice as Much as Children, Study Finds</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-<style>
-  /* ═══ Reset ═══ */
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  <style>
+    /* ═══════════ RESET ═══════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-  :root {
-    --ff: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    --ff-serif: 'Lora', Georgia, serif;
-    --c-bg: #0f0f0f;
-    --c-surface: #1a1a1a;
-    --c-surface2: #242424;
-    --c-text: #f0f0f0;
-    --c-muted: #888;
-    --c-accent: #ef4444;
-    --c-accent-glow: rgba(239, 68, 68, 0.25);
-    --c-blue: #3b82f6;
-    --c-blue-glow: rgba(59, 130, 246, 0.2);
-    --c-gold: #f59e0b;
-    --c-border: #2a2a2a;
-    --max-w: 980px;
-    --radius: 12px;
-  }
+    :root {
+      --ff-headline: 'Libre Franklin', 'Arial', sans-serif;
+      --ff-body: 'Lora', 'Georgia', serif;
+      --ff-ui: 'Inter', -apple-system, sans-serif;
+      --ff-mono: 'JetBrains Mono', monospace;
+      --c-bg: #ffffff;
+      --c-surface: #f7f7f5;
+      --c-text: #1a1a1a;
+      --c-text-secondary: #555555;
+      --c-text-muted: #888888;
+      --c-accent: #d32f2f;
+      --c-accent-dark: #b71c1c;
+      --c-blue: #1565c0;
+      --c-blue-dark: #0d47a1;
+      --c-gold: #f9a825;
+      --c-border: #e0e0e0;
+      --c-border-light: #f0f0f0;
+      --shadow-card: 0 1px 4px rgba(0,0,0,0.06), 0 2px 12px rgba(0,0,0,0.04);
+      --shadow-hover: 0 6px 24px rgba(0,0,0,0.12);
+      --radius: 6px;
+      --max-wide: 1140px;
+    }
 
-  body {
-    font-family: var(--ff);
-    background: var(--c-bg);
-    color: var(--c-text);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-    min-height: 100vh;
-  }
+    html { font-size: 17px; scroll-behavior: smooth; }
+    body {
+      font-family: var(--ff-body);
+      color: var(--c-text);
+      background: var(--c-bg);
+      line-height: 1.78;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
 
-  /* ═══ Satire bar ═══ */
-  .satire-bar {
-    background: repeating-linear-gradient(-45deg, #f59e0b, #f59e0b 10px, #fbbf24 10px, #fbbf24 20px);
-    text-align: center;
-    padding: 8px 16px;
-    font-size: 0.7rem;
-    font-weight: 800;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: #1a1a1a;
-  }
+    /* ═══════════ SITE HEADER ═══════════ */
+    .site-header {
+      border-bottom: 3px solid var(--c-text);
+    }
+    .header-top {
+      display: flex; align-items: center; justify-content: space-between;
+      max-width: var(--max-wide); margin: 0 auto;
+      padding: 10px 24px;
+      font-family: var(--ff-ui); font-size: 0.72rem; color: var(--c-text-muted);
+    }
+    .header-top a { color: var(--c-text-muted); }
+    .header-top a:hover { color: var(--c-accent); }
+    .header-brand {
+      text-align: center;
+      padding: 20px 24px 16px;
+      border-top: 1px solid var(--c-border);
+      border-bottom: 1px solid var(--c-border);
+    }
+    .brand-name {
+      font-family: var(--ff-headline);
+      font-size: 2.6rem; font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--c-text); line-height: 1;
+    }
+    .brand-tagline {
+      font-family: var(--ff-ui);
+      font-size: 0.68rem; color: var(--c-text-muted);
+      letter-spacing: 0.15em; text-transform: uppercase;
+      margin-top: 5px;
+    }
+    .header-nav {
+      display: flex; justify-content: center; gap: 0;
+      max-width: var(--max-wide); margin: 0 auto;
+      font-family: var(--ff-ui); font-size: 0.78rem; font-weight: 600;
+    }
+    .header-nav a {
+      padding: 10px 18px;
+      color: var(--c-text-secondary);
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .header-nav a:hover, .header-nav a.active {
+      color: var(--c-accent); border-bottom-color: var(--c-accent);
+    }
 
-  /* ═══ Hero ═══ */
-  .hero {
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 80vh;
-    padding: 60px 24px;
-  }
-  .hero::before {
-    content: '';
-    position: absolute; inset: 0;
-    background: url('/study-hero.png') center/cover no-repeat;
-    filter: brightness(0.25) blur(6px);
-    transform: scale(1.1);
-    z-index: 0;
-  }
-  .hero::after {
-    content: '';
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(15,15,15,0.3) 0%, rgba(15,15,15,0.95) 100%);
-    z-index: 1;
-  }
-  .hero-content {
-    position: relative; z-index: 2;
-    text-align: center;
-    max-width: 720px;
-  }
-  .hero-badge {
-    display: inline-block;
-    background: var(--c-accent);
-    color: #fff;
-    font-size: 0.65rem;
-    font-weight: 800;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    padding: 5px 16px;
-    border-radius: 30px;
-    margin-bottom: 24px;
-  }
-  .hero h1 {
-    font-size: clamp(2rem, 5.5vw, 3.4rem);
-    font-weight: 900;
-    line-height: 1.08;
-    letter-spacing: -0.03em;
-    margin-bottom: 20px;
-  }
-  .hero h1 .accent { color: var(--c-accent); }
-  .hero h1 .blue { color: var(--c-blue); }
-  .hero-sub {
-    font-family: var(--ff-serif);
-    font-size: 1.15rem;
-    color: var(--c-muted);
-    max-width: 560px;
-    margin: 0 auto 36px;
-    line-height: 1.6;
-    font-style: italic;
-  }
-  .hero-stats {
-    display: flex;
-    justify-content: center;
-    gap: 32px;
-    margin-bottom: 40px;
-    flex-wrap: wrap;
-  }
-  .hero-stat {
-    text-align: center;
-  }
-  .hero-stat .num {
-    font-size: 2.4rem;
-    font-weight: 900;
-    line-height: 1;
-  }
-  .hero-stat .num.red { color: var(--c-accent); }
-  .hero-stat .num.blue { color: var(--c-blue); }
-  .hero-stat .num.gold { color: var(--c-gold); }
-  .hero-stat .label {
-    font-size: 0.68rem;
-    color: var(--c-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    margin-top: 4px;
-  }
-  .hero-actions {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 14px 28px;
-    border-radius: 10px;
-    font-family: var(--ff);
-    font-size: 0.88rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: transform 0.15s, box-shadow 0.15s;
-    border: none;
-    cursor: pointer;
-  }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-news {
-    background: var(--c-accent);
-    color: #fff;
-    box-shadow: 0 4px 20px var(--c-accent-glow);
-  }
-  .btn-news:hover { box-shadow: 0 8px 30px var(--c-accent-glow); }
-  .btn-paper {
-    background: var(--c-surface2);
-    color: #fff;
-    border: 1px solid var(--c-border);
-    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-  }
-  .btn-paper:hover { box-shadow: 0 8px 30px var(--c-blue-glow); border-color: var(--c-blue); }
-  .btn .icon { font-size: 1.2rem; }
+    /* ═══════════ BREAKING BAR ═══════════ */
+    .breaking-bar {
+      background: var(--c-accent-dark); color: #fff;
+      font-family: var(--ff-ui);
+      display: flex; align-items: center;
+      padding: 0;
+      overflow: hidden;
+    }
+    .breaking-label {
+      background: var(--c-accent);
+      padding: 10px 18px;
+      font-size: 0.68rem; font-weight: 800;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .breaking-text {
+      padding: 10px 20px;
+      font-size: 0.8rem; font-weight: 600;
+      white-space: nowrap;
+      animation: scroll-left 28s linear infinite;
+    }
+    @keyframes scroll-left {
+      0% { transform: translateX(60vw); }
+      100% { transform: translateX(-100%); }
+    }
 
-  /* ═══ Cards Section ═══ */
-  .cards-section {
-    max-width: var(--max-w);
-    margin: 0 auto;
-    padding: 60px 24px 80px;
-  }
-  .section-label {
-    text-align: center;
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--c-muted);
-    margin-bottom: 12px;
-  }
-  .section-title {
-    text-align: center;
-    font-size: 1.8rem;
-    font-weight: 800;
-    margin-bottom: 48px;
-    letter-spacing: -0.02em;
-  }
-  .cards-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-    gap: 24px;
-  }
-  @media (max-width: 500px) {
-    .cards-grid { grid-template-columns: 1fr; }
-  }
-  .card {
-    background: var(--c-surface);
-    border: 1px solid var(--c-border);
-    border-radius: var(--radius);
-    padding: 32px 28px 28px;
-    display: flex;
-    flex-direction: column;
-    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
-    text-decoration: none;
-    color: inherit;
-  }
-  .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 40px rgba(0,0,0,0.3);
-  }
-  .card.news:hover { border-color: var(--c-accent); }
-  .card.paper:hover { border-color: var(--c-blue); }
-  .card-icon {
-    width: 48px; height: 48px;
-    border-radius: 10px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-  }
-  .card.news .card-icon { background: rgba(239,68,68,0.12); }
-  .card.paper .card-icon { background: rgba(59,130,246,0.12); }
-  .card-tag {
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    margin-bottom: 8px;
-  }
-  .card.news .card-tag { color: var(--c-accent); }
-  .card.paper .card-tag { color: var(--c-blue); }
-  .card h3 {
-    font-size: 1.2rem;
-    font-weight: 800;
-    line-height: 1.25;
-    margin-bottom: 10px;
-  }
-  .card p {
-    font-size: 0.88rem;
-    color: var(--c-muted);
-    line-height: 1.55;
-    flex: 1;
-    margin-bottom: 20px;
-  }
-  .card-features {
-    list-style: none;
-    font-size: 0.78rem;
-    color: var(--c-muted);
-    border-top: 1px solid var(--c-border);
-    padding-top: 16px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
-  }
-  .card-features li::before {
-    content: '\2713 ';
-    color: var(--c-accent);
-    font-weight: 700;
-  }
-  .card.paper .card-features li::before { color: var(--c-blue); }
+    /* ═══════════ MAIN GRID ═══════════ */
+    .front-page {
+      max-width: var(--max-wide);
+      margin: 0 auto;
+      padding: 32px 24px 60px;
+    }
 
-  /* ═══ Disclaimer ═══ */
-  .disclaimer-section {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 0 24px 60px;
-    text-align: center;
-  }
-  .disclaimer-box {
-    background: rgba(245, 158, 11, 0.08);
-    border: 1px solid rgba(245, 158, 11, 0.25);
-    border-radius: var(--radius);
-    padding: 24px;
-    font-size: 0.82rem;
-    color: #ccc;
-    line-height: 1.6;
-  }
-  .disclaimer-box strong { color: var(--c-gold); }
+    /* ── Lead Story ── */
+    .lead-story {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 32px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--c-border);
+      margin-bottom: 36px;
+    }
+    @media (max-width: 800px) {
+      .lead-story { grid-template-columns: 1fr; }
+    }
+    .lead-image {
+      position: relative; overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+    }
+    .lead-image img {
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
+      min-height: 340px;
+    }
+    .lead-image .img-credit {
+      position: absolute; bottom: 0; right: 0;
+      background: rgba(0,0,0,0.65); color: #aaa;
+      font-family: var(--ff-ui); font-size: 0.6rem;
+      padding: 4px 10px; border-radius: var(--radius) 0 0 0;
+    }
+    .lead-text {
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .lead-section {
+      font-family: var(--ff-ui); font-size: 0.68rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--c-accent); margin-bottom: 10px;
+    }
+    .lead-headline {
+      font-family: var(--ff-headline);
+      font-size: 2.4rem; font-weight: 900;
+      line-height: 1.1; letter-spacing: -0.025em;
+      color: var(--c-text); margin-bottom: 14px;
+      transition: color 0.15s;
+    }
+    .lead-story:hover .lead-headline { color: var(--c-accent); }
+    .lead-dek {
+      font-family: var(--ff-body);
+      font-size: 1.05rem; color: var(--c-text-secondary);
+      line-height: 1.55; margin-bottom: 18px;
+    }
+    .lead-byline {
+      font-family: var(--ff-ui); font-size: 0.75rem;
+      color: var(--c-text-muted);
+    }
+    .lead-byline strong { color: var(--c-text); }
 
-  /* ═══ Footer ═══ */
-  footer {
-    border-top: 1px solid var(--c-border);
-    text-align: center;
-    padding: 24px;
-    font-size: 0.72rem;
-    color: #555;
-  }
-</style>
+    /* ── Stat strip ── */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 36px;
+      box-shadow: var(--shadow-card);
+    }
+    @media (max-width: 600px) {
+      .stat-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    .stat-cell {
+      text-align: center;
+      padding: 22px 12px;
+      border-right: 1px solid var(--c-border);
+      background: var(--c-surface);
+    }
+    .stat-cell:last-child { border-right: none; }
+    .stat-cell .val {
+      font-family: var(--ff-headline);
+      font-size: 1.9rem; font-weight: 900; line-height: 1;
+    }
+    .stat-cell .val.red { color: var(--c-accent); }
+    .stat-cell .val.blue { color: var(--c-blue); }
+    .stat-cell .val.gold { color: #e65100; }
+    .stat-cell .val.dark { color: var(--c-text); }
+    .stat-cell .lbl {
+      font-family: var(--ff-ui); font-size: 0.65rem;
+      color: var(--c-text-muted); text-transform: uppercase;
+      letter-spacing: 0.06em; font-weight: 600; margin-top: 5px;
+    }
 
-<!-- Satire bar -->
-<div class="satire-bar">
-  &#9888; Satire / Parody &mdash; All content is fictional and created for entertainment only &#9888;
+    /* ── Section label ── */
+    .section-bar {
+      font-family: var(--ff-ui); font-size: 0.72rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--c-text); padding-bottom: 10px;
+      border-bottom: 2px solid var(--c-text);
+      margin-bottom: 24px;
+    }
+
+    /* ── Two-column stories ── */
+    .stories-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 700px) {
+      .stories-grid { grid-template-columns: 1fr; }
+    }
+
+    .story-card {
+      display: flex; flex-direction: column;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #fff;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .story-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+    .story-thumb {
+      position: relative; overflow: hidden;
+      background: var(--c-surface);
+      height: 200px;
+    }
+    .story-thumb img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      filter: brightness(0.88);
+      transition: filter 0.2s;
+    }
+    .story-card:hover .story-thumb img { filter: brightness(1); }
+    .story-thumb .thumb-badge {
+      position: absolute; top: 12px; left: 12px;
+      font-family: var(--ff-ui); font-size: 0.6rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 4px 12px; border-radius: 3px;
+      color: #fff;
+    }
+    .thumb-badge.news-badge { background: var(--c-accent); }
+    .thumb-badge.paper-badge { background: var(--c-blue); }
+    .story-body {
+      padding: 20px 22px 24px;
+      flex: 1; display: flex; flex-direction: column;
+    }
+    .story-section {
+      font-family: var(--ff-ui); font-size: 0.62rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.1em;
+      margin-bottom: 6px;
+    }
+    .story-section.red { color: var(--c-accent); }
+    .story-section.blue { color: var(--c-blue); }
+    .story-headline {
+      font-family: var(--ff-headline);
+      font-size: 1.2rem; font-weight: 800;
+      line-height: 1.22; margin-bottom: 10px;
+      color: var(--c-text);
+    }
+    .story-card:hover .story-headline { color: var(--c-accent); }
+    .story-card.paper:hover .story-headline { color: var(--c-blue); }
+    .story-dek {
+      font-family: var(--ff-body);
+      font-size: 0.88rem; color: var(--c-text-secondary);
+      line-height: 1.5; flex: 1;
+      margin-bottom: 14px;
+    }
+    .story-meta {
+      font-family: var(--ff-ui); font-size: 0.7rem;
+      color: var(--c-text-muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--c-border-light);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .story-meta .read-link {
+      font-weight: 700; color: var(--c-accent);
+      transition: color 0.15s;
+    }
+    .story-card.paper .story-meta .read-link { color: var(--c-blue); }
+
+    /* ── More Headlines ── */
+    .headlines-list {
+      list-style: none;
+      border: 1px solid var(--c-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: var(--shadow-card);
+    }
+    .headlines-list li {
+      display: flex; align-items: center; gap: 16px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--c-border-light);
+      font-family: var(--ff-ui); font-size: 0.85rem;
+      transition: background 0.15s;
+    }
+    .headlines-list li:last-child { border-bottom: none; }
+    .headlines-list li:hover { background: var(--c-surface); }
+    .headlines-list .hl-section {
+      font-size: 0.6rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--c-accent);
+      flex-shrink: 0; width: 72px;
+    }
+    .headlines-list .hl-text {
+      font-weight: 600; color: var(--c-text); line-height: 1.3;
+    }
+
+    /* ── Pull quote banner ── */
+    .quote-banner {
+      background: var(--c-surface);
+      border-top: 3px solid var(--c-accent);
+      border-bottom: 3px solid var(--c-accent);
+      padding: 36px 40px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+    .quote-banner blockquote {
+      font-family: var(--ff-headline);
+      font-size: 1.45rem; font-weight: 700;
+      line-height: 1.35; color: var(--c-text);
+      max-width: 700px; margin: 0 auto;
+      font-style: normal;
+    }
+    .quote-banner cite {
+      display: block; margin-top: 12px;
+      font-family: var(--ff-ui); font-size: 0.78rem;
+      font-style: normal; color: var(--c-text-muted);
+    }
+
+    /* ═══════════ FOOTER ═══════════ */
+    .site-footer {
+      background: var(--c-text); color: #aaa;
+      padding: 36px 24px;
+      font-family: var(--ff-ui); font-size: 0.75rem; line-height: 1.6;
+    }
+    .footer-inner {
+      max-width: var(--max-wide); margin: 0 auto;
+      text-align: center;
+    }
+    .footer-brand {
+      font-family: var(--ff-headline); font-size: 1.2rem; font-weight: 900;
+      color: #fff; margin-bottom: 6px;
+    }
+    .footer-links {
+      display: flex; justify-content: center; gap: 18px;
+      margin-top: 14px; flex-wrap: wrap;
+    }
+    .footer-links a { color: #777; font-size: 0.72rem; }
+    .footer-links a:hover { color: #fff; }
+
+    /* ═══════════ RESPONSIVE ═══════════ */
+    @media (max-width: 640px) {
+      html { font-size: 15px; }
+      .brand-name { font-size: 1.7rem; }
+      .lead-headline { font-size: 1.7rem; }
+      .header-nav { flex-wrap: wrap; }
+      .header-nav a { padding: 8px 12px; font-size: 0.72rem; }
+      .quote-banner { padding: 28px 20px; }
+      .quote-banner blockquote { font-size: 1.15rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header class="site-header">
+  <div class="header-top">
+    <span>Monday, June 2, 2025</span>
+    <span>
+      <a href="#">Today's Paper</a> &nbsp;|&nbsp;
+      <a href="#">Newsletter</a> &nbsp;|&nbsp;
+      <a href="#">Subscribe</a>
+    </span>
+  </div>
+  <div class="header-brand">
+    <div class="brand-name">The Daily Perspective</div>
+    <div class="brand-tagline">Independent Journalism Since 1987</div>
+  </div>
+  <nav class="header-nav">
+    <a href="/" class="active">Home</a>
+    <a href="#">World</a>
+    <a href="#">Politics</a>
+    <a href="/news">Science</a>
+    <a href="#">Health</a>
+    <a href="#">Culture</a>
+    <a href="#">Opinion</a>
+    <a href="#">Business</a>
+  </nav>
+</header>
+
+<!-- ═══════════ BREAKING BAR ═══════════ -->
+<div class="breaking-bar">
+  <span class="breaking-label">Breaking</span>
+  <span class="breaking-text">
+    New study of 1,847 fathers reveals wives cause approximately twice the daily stress of children &mdash;
+    Spouse-Related Stress Index scores 7.21 vs. 3.58 for Child-Related Stress &mdash;
+    Effect size "well beyond what we typically see in behavioral science," says lead researcher &mdash;
+    Full paper published in Journal of Domestic Behavioral Sciences
+  </span>
 </div>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="hero-content">
-    <div class="hero-badge">Fictional Satirical Research</div>
-    <h1>
-      Wives Stress Men<br/>
-      <span class="accent">Twice</span> as Much<br/>
-      as <span class="blue">Children</span> Do
-    </h1>
-    <p class="hero-sub">
-      A completely fictional academic study and its equally fictional newspaper coverage,
-      crafted with real statistical formatting and delivered with tongue firmly in cheek.
-    </p>
-    <div class="hero-stats">
-      <div class="hero-stat">
-        <div class="num red">7.21</div>
-        <div class="label">Spouse Stress</div>
+<!-- ═══════════ FRONT PAGE ═══════════ -->
+<main class="front-page">
+
+  <!-- ── Lead Story ── -->
+  <a href="/news" style="text-decoration:none; color:inherit; display:block;">
+    <div class="lead-story">
+      <div class="lead-image">
+        <img src="/study-hero.png" alt="Stressed man with face in his hands" />
+        <span class="img-credit">Satirical / Parody</span>
       </div>
-      <div class="hero-stat">
-        <div class="num blue">3.58</div>
-        <div class="label">Child Stress</div>
-      </div>
-      <div class="hero-stat">
-        <div class="num gold">2.01:1</div>
-        <div class="label">The Ratio</div>
+      <div class="lead-text">
+        <div class="lead-section">Exclusive &bull; Health &amp; Family</div>
+        <h1 class="lead-headline">
+          Study Finds Wives Cause Men Twice&nbsp;as&nbsp;Much Stress as Children
+        </h1>
+        <p class="lead-dek">
+          A sweeping cross-sectional survey of nearly 1,850 married fathers reveals that
+          spousal interactions generate roughly double the day-to-day stress of parenting
+          demands &mdash; and the gap widens the longer the marriage lasts. The researchers
+          call the effect size &ldquo;well beyond what we typically see in behavioral science.&rdquo;
+        </p>
+        <div class="lead-byline">
+          By <strong>Claire Merriweather</strong> &bull; June 2, 2025 &bull; 8 min read
+        </div>
       </div>
     </div>
-    <div class="hero-actions">
-      <a href="/news" class="btn btn-news">
-        <span class="icon">&#128240;</span>
-        Read the News Article
-      </a>
-      <a href="/study" class="btn btn-paper">
-        <span class="icon">&#128220;</span>
-        Read the Full Paper
-      </a>
+  </a>
+
+  <!-- ── Key stats ── -->
+  <div class="stat-strip">
+    <div class="stat-cell">
+      <div class="val red">7.21</div>
+      <div class="lbl">Spouse Stress</div>
+    </div>
+    <div class="stat-cell">
+      <div class="val blue">3.58</div>
+      <div class="lbl">Child Stress</div>
+    </div>
+    <div class="stat-cell">
+      <div class="val gold">2.01 : 1</div>
+      <div class="lbl">Stress Ratio</div>
+    </div>
+    <div class="stat-cell">
+      <div class="val dark">1,847</div>
+      <div class="lbl">Fathers Surveyed</div>
     </div>
   </div>
-</section>
 
-<!-- Cards -->
-<section class="cards-section">
-  <div class="section-label">Two ways to experience the study</div>
-  <h2 class="section-title">Choose Your Format</h2>
-  <div class="cards-grid">
+  <!-- ── Read Options ── -->
+  <div class="section-bar">Read the Full Coverage</div>
 
-    <a href="/news" class="card news">
-      <div class="card-icon">&#128240;</div>
-      <div class="card-tag">The Daily Perspective</div>
-      <h3>Newspaper Article</h3>
-      <p>
-        A modern news-website-style article reporting on the fictional study.
-        Complete with journalist byline, expert quotes, pull quotes, infographic
-        charts, methodology sidebar, and trending headlines.
-      </p>
-      <ul class="card-features">
-        <li>News layout</li>
-        <li>Expert quotes</li>
-        <li>3 infographics</li>
-        <li>Share buttons</li>
-        <li>Trending sidebar</li>
-        <li>Quick-facts card</li>
-      </ul>
+  <div class="stories-grid">
+
+    <a href="/news" class="story-card news" style="text-decoration:none; color:inherit;">
+      <div class="story-thumb">
+        <img src="/study-hero.png" alt="Stressed man — newspaper article" />
+        <span class="thumb-badge news-badge">News Article</span>
+      </div>
+      <div class="story-body">
+        <div class="story-section red">The Daily Perspective &bull; Science</div>
+        <h2 class="story-headline">
+          Study Finds Wives Cause Men Twice as Much Stress as Children
+        </h2>
+        <p class="story-dek">
+          The full newspaper-style report with journalist byline, expert quotes, interactive
+          charts, methodology breakdown, and reactions from fictional marriage counselors.
+        </p>
+        <div class="story-meta">
+          <span>By Claire Merriweather &bull; 8 min</span>
+          <span class="read-link">Read Article &rarr;</span>
+        </div>
+      </div>
     </a>
 
-    <a href="/study" class="card paper">
-      <div class="card-icon">&#128220;</div>
-      <div class="card-tag">Journal of Domestic Behavioral Sciences</div>
-      <h3>Academic Research Paper</h3>
-      <p>
-        The full peer-reviewed-style journal article with formal academic structure:
-        abstract, literature review, methodology, results with tables and charts,
-        discussion, limitations, references, and appendix.
-      </p>
-      <ul class="card-features">
-        <li>Journal format</li>
-        <li>4 data tables</li>
-        <li>4 Chart.js figures</li>
-        <li>p-values &amp; CIs</li>
-        <li>References</li>
-        <li>Survey appendix</li>
-      </ul>
+    <a href="/study" class="story-card paper" style="text-decoration:none; color:inherit;">
+      <div class="story-thumb">
+        <img src="/study-hero.png" alt="Stressed man — academic paper" style="filter: brightness(0.6) saturate(0.5);" />
+        <span class="thumb-badge paper-badge">Academic Paper</span>
+      </div>
+      <div class="story-body">
+        <div class="story-section blue">Journal of Domestic Behavioral Sciences &bull; Vol. 47</div>
+        <h2 class="story-headline">
+          Comparative Analysis of Perceived Stress Sources Among Married Fathers
+        </h2>
+        <p class="story-dek">
+          The complete peer-reviewed-style journal article with abstract, methodology, statistical
+          tables, 4 interactive figures, regression analysis, references, and survey appendix.
+        </p>
+        <div class="story-meta">
+          <span>Sighman, Coachman &amp; Naptyme &bull; 2025</span>
+          <span class="read-link">Read Paper &rarr;</span>
+        </div>
+      </div>
     </a>
 
   </div>
-</section>
 
-<!-- Disclaimer -->
-<section class="disclaimer-section">
-  <div class="disclaimer-box">
-    <strong>&#9888; Satire / Parody Disclaimer</strong><br/>
-    Everything on this site is <strong>completely fictional</strong> and created for
-    <strong>entertainment purposes only</strong>. No real study was conducted. All authors,
-    institutions, data, survey responses, statistical results, quotes, and citations are
-    fabricated. "The Daily Perspective" and "Journal of Domestic Behavioral Sciences" do not exist.
-    This content should not be cited, shared as fact, or interpreted as real research or journalism.
+  <!-- ── Pull Quote ── -->
+  <div class="quote-banner">
+    <blockquote>
+      &ldquo;My kids break my things. My wife breaks my spirit. The difference is
+      that my kids feel bad about it afterward.&rdquo;
+    </blockquote>
+    <cite>&mdash; Anonymous survey respondent, Age 41, married 14 years</cite>
   </div>
-</section>
 
-<footer>
-  &copy; 2025 &mdash; Satirical project. All rights imagined. Not a real study.
+  <!-- ── More Headlines ── -->
+  <div class="section-bar">More From This Study</div>
+
+  <ul class="headlines-list">
+    <li>
+      <span class="hl-section">Finding</span>
+      <span class="hl-text">&ldquo;We Need to Talk&rdquo; rated 8.41/10 as most stressful phrase in marriage</span>
+    </li>
+    <li>
+      <span class="hl-section">Data</span>
+      <span class="hl-text">Stress ratio climbs from 1.72:1 in newlyweds to 2.38:1 after 16 years of marriage</span>
+    </li>
+    <li>
+      <span class="hl-section">Method</span>
+      <span class="hl-text">Participants confirmed they completed the survey &ldquo;without spousal supervision&rdquo;</span>
+    </li>
+    <li>
+      <span class="hl-section">Analysis</span>
+      <span class="hl-text">Cohen&rsquo;s d = 2.23 &mdash; &ldquo;well beyond what we typically see in behavioral science&rdquo;</span>
+    </li>
+    <li>
+      <span class="hl-section">Reaction</span>
+      <span class="hl-text">Researchers acknowledge companion study would likely be titled &ldquo;Husbands Cause Three Times as Much Stress, and We Have Receipts&rdquo;</span>
+    </li>
+    <li>
+      <span class="hl-section">Limitation</span>
+      <span class="hl-text">Authors note study&rsquo;s foremost limitation: &ldquo;It is entirely made up&rdquo;</span>
+    </li>
+  </ul>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">The Daily Perspective</div>
+    <div>&copy; 2025 The Daily Perspective. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/news">News Article</a>
+      <a href="/study">Full Paper</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
 </footer>
 
-</Layout>
+</body>
+</html>
