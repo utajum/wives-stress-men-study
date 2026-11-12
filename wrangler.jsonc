@@ -1,0 +1,6 @@
+{
+  "name": "wives-stress-men-study",
+  "compatibility_date": "2026-11-10",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "wives-stress-men-study.elevatech.xyz", "custom_domain": true }]
+}
